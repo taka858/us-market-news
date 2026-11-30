@@ -4,198 +4,192 @@
     {
       "name": "10Y Treasury",
       "yield": 4.25,
-      "date": "2026-11-29T03:26:48.948306"
+      "date": "2026-11-30T03:54:10.260016"
     },
     {
       "name": "2Y Treasury",
       "yield": 4.75,
-      "date": "2026-11-29T03:26:48.948312"
+      "date": "2026-11-30T03:54:10.260023"
     }
   ],
   "bitcoin": {
-    "price": 59279,
-    "date": "2026-11-29T03:26:48.980933"
+    "price": 60472,
+    "date": "2026-11-30T03:54:10.357628"
   },
   "news": [
     {
-      "title": "Einhell Professional Tools ~25% off (e.g. 2 Piece Kit 2x 5Ah $359, Was $479) + Delivery ($0 C&C/ in-Store) @ Bunnings",
-      "source": "Ozbargain.com.au",
-      "url": "https://www.ozbargain.com.au/node/986240",
-      "date": "2026-11-28T03:17:30Z"
-    },
-    {
-      "title": "Starpharma Holdings And 2 Australian Growth Stocks To Watch",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/d77a8d2bb042d5f1",
-      "date": "2026-11-28T03:15:13Z"
-    },
-    {
-      "title": "Why You Can Remember What Happened and Still Feel Like You’re Wrong",
-      "source": "The Good Men Project",
-      "url": "https://goodmenproject.com/featured-content/why-you-can-remember-what-happened-and-still-feel-like-youre-wrong/",
-      "date": "2026-11-28T03:00:06Z"
-    },
-    {
-      "title": "Hormones: Our body’s orchestra",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/world/mind-field/hormones-our-bodys-orchestra/articleshow/136236962.cms",
-      "date": "2026-11-28T02:57:10Z"
-    },
-    {
-      "title": "Why can’t sugar gliders be alone?",
+      "title": "Do Chihuahuas only pick one person?",
       "source": "Lifesciencesworld.com",
-      "url": "https://www.lifesciencesworld.com/why-cant-sugar-gliders-be-alone/",
-      "date": "2026-11-28T02:52:15Z"
+      "url": "https://www.lifesciencesworld.com/do-chihuahuas-only-pick-one-person/",
+      "date": "2026-11-29T03:47:55Z"
     },
     {
-      "title": "Russia Crypto Exam Allows One Wrong Answer, Even for Qualified Investors",
+      "title": "The S&P 500 Index Recently Fell to Its Lowest Level Since the 2022 Bear Market. Here's What History Says About Whether You Should Buy Stocks Right Now",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/d3f1ea7535d0a20c",
+      "date": "2026-11-29T03:29:54Z"
+    },
+    {
+      "title": "3 Canadian Dividend Stocks With Yields Up To 3%",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/4fb56153e12673cb",
+      "date": "2026-11-29T03:29:50Z"
+    },
+    {
+      "title": "3 Bank Stocks to Watch After the United Fidelity Bank Seizure",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/ce2c4ba0c38b2278",
+      "date": "2026-11-29T03:29:23Z"
+    },
+    {
+      "title": "Trump’s ill-conceived Nvidia intervention can’t save the AI trade from a market reckoning",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/947419b7cd147269",
+      "date": "2026-11-29T03:28:52Z"
+    },
+    {
+      "title": "Dollar set for modest weekly gain as risk appetite returns across markets",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/world-news/dollar-set-for-modest-weekly-gain-as-risk-appetite-returns-across-markets-126112900087_1.html",
+      "date": "2026-11-29T03:17:21Z"
+    },
+    {
+      "title": "Trump-backed World Liberty Crypto Token Fell Around 50% Friday Night",
+      "source": "Slashdot.org",
+      "url": "https://news.slashdot.org/story/26/11/29/0313254/trump-backed-world-liberty-crypto-token-fell-around-50-friday-night",
+      "date": "2026-11-29T03:15:00Z"
+    },
+    {
+      "title": "Nvidia to pay $290 million to settle crypto-mining disclosure lawsuit",
+      "source": "Techreport.com",
+      "url": "https://techreport.com/news/nvidia-to-pay-290-million-to-settle-crypto-mining-disclosure-lawsuit/",
+      "date": "2026-11-29T02:55:58Z"
+    },
+    {
+      "title": "Are foxes sensitive?",
+      "source": "Lifesciencesworld.com",
+      "url": "https://www.lifesciencesworld.com/are-foxes-sensitive/",
+      "date": "2026-11-29T02:46:36Z"
+    },
+    {
+      "title": "Falling gold is only half the story for gold loan stocks. The other half is a rule that changed in April",
+      "source": "Economictimes.com",
+      "url": "https://m.economictimes.com/prime/falling-gold-is-only-half-the-story-for-gold-loan-stocks-the-other-half-is-a-rule-that-changed-in-april/primearticleshow/136258498.cms",
+      "date": "2026-11-29T02:44:22Z"
+    },
+    {
+      "title": "Bitcoin Trading Volume Jumped 37% in November, Peaking on the Month’s Lowest Close",
       "source": "Dcforecasts.com",
-      "url": "https://www.dcforecasts.com/bitcoin-news/russia-crypto-exam-one-wrong-answer/",
-      "date": "2026-11-28T02:43:35Z"
+      "url": "https://www.dcforecasts.com/analysis/bitcoin-trading-volume-november-lowest-close/",
+      "date": "2026-11-29T02:44:00Z"
+    },
+    {
+      "title": "Are laughing kookaburras rare?",
+      "source": "Lifesciencesworld.com",
+      "url": "https://www.lifesciencesworld.com/are-laughing-kookaburras-rare/",
+      "date": "2026-11-29T02:37:43Z"
+    },
+    {
+      "title": "Bitcoin slips below its June lows as the Crypto Fear & Greed Index hits 9",
+      "source": "Crypto Briefing",
+      "url": "https://cryptobriefing.com/bitcoin-below-june-lows-fear-index-9/",
+      "date": "2026-11-29T02:34:29Z"
+    },
+    {
+      "title": "She Plans to Retire in Early 2028 With a $1.2 Million 401(k), 80% in Stocks. If Wall Street’s Record-Profit Bet Snaps Back and Stocks Fall 10%, She Loses $96,000 Just as Withdrawals Begin",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/4319b2def9bbc8de",
+      "date": "2026-11-29T02:27:29Z"
+    },
+    {
+      "title": "'That's the thing about travelling': British woman fights back tears while leaving Goa after a week, says its people, culture and sunsets made the place feel like home",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/life-style/people/thats-the-thing-about-travelling-british-woman-fights-back-tears-while-leaving-goa-after-a-week-says-its-people-culture-and-sunsets-made-the-place-feel-like-home/articleshow/136218412.cms",
+      "date": "2026-11-29T02:22:06Z"
     },
     {
       "title": "Economic Digest: A Snapshot of Nepal’s Business News",
       "source": "Khabarhub.com",
-      "url": "https://english.khabarhub.com/2026/28/577311/",
-      "date": "2026-11-28T02:15:25Z"
+      "url": "https://english.khabarhub.com/2026/29/577411/",
+      "date": "2026-11-29T02:15:05Z"
     },
     {
-      "title": "What animal is very territorial?",
-      "source": "Lifesciencesworld.com",
-      "url": "https://www.lifesciencesworld.com/what-animal-is-very-territorial/",
-      "date": "2026-11-28T02:02:22Z"
-    },
-    {
-      "title": "lumibot 4.6.101",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/lumibot/4.6.101/",
-      "date": "2026-11-28T02:01:52Z"
-    },
-    {
-      "title": "Vanguard's Growth ETF Has 3 Stocks Making Up More Than a Third of It. Only 1 Has Held Up in the Tech Sell-Off",
+      "title": "Lundin Gold Heads 3 Top Gold Stocks To Watch",
       "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/7d2bac66e90a087b",
-      "date": "2026-11-28T02:00:06Z"
+      "url": "https://biztoc.com/x/5ff4e4c2a2421354",
+      "date": "2026-11-29T02:14:36Z"
     },
     {
-      "title": "CryptoStar shareholders to vote on share consolidation of up to 30:1",
-      "source": "Crypto Briefing",
-      "url": "https://cryptobriefing.com/cryptostar-shareholders-vote-share-consolidation/",
-      "date": "2026-11-28T01:48:32Z"
-    },
-    {
-      "title": "CryptoStar USA shuts down its last Bitcoin miners in Utah",
-      "source": "Crypto Briefing",
-      "url": "https://cryptobriefing.com/cryptostar-usa-shuts-down-bitcoin-miners/",
-      "date": "2026-11-28T01:46:14Z"
-    },
-    {
-      "title": "Pin Up Casino Azərbaycanda hesab və ödəniş imkanları",
-      "source": "Blogdoandroid.com",
-      "url": "https://blogdoandroid.com/pin-up-casino-az-rbaycanda-hesab-v-od-nis-imkanlari/",
-      "date": "2026-11-28T01:28:38Z"
-    },
-    {
-      "title": "Sensex falls 989 points as investors book profits",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/sensex-falls-989-points-as-investors-book-profits/articleshow/136236325.cms",
-      "date": "2026-11-28T01:28:14Z"
-    },
-    {
-      "title": "How do lemurs flirt?",
-      "source": "Lifesciencesworld.com",
-      "url": "https://www.lifesciencesworld.com/how-do-lemurs-flirt/",
-      "date": "2026-11-28T01:23:35Z"
-    },
-    {
-      "title": "Why do people keep sugar gliders?",
-      "source": "Lifesciencesworld.com",
-      "url": "https://www.lifesciencesworld.com/why-do-people-keep-sugar-gliders/",
-      "date": "2026-11-28T01:21:33Z"
-    },
-    {
-      "title": "3 AI Infrastructure Stocks to Watch As Apple OpenAI Fight Tests Chip Demand",
+      "title": "dotdigital Group And 2 British Dividend Stocks To Watch",
       "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/c822f985b1b82d58",
-      "date": "2026-11-28T01:14:33Z"
+      "url": "https://biztoc.com/x/d6e29639b5174a1b",
+      "date": "2026-11-29T02:14:34Z"
     },
     {
-      "title": "Michael Burry still sees 2 stocks worth betting against",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/00644180f86266df",
-      "date": "2026-11-28T01:14:07Z"
-    },
-    {
-      "title": "Bonds Mens Underwear Original Raglan Tee, Black (2 Pack) $14.50 (RRP $34.99) +Delivery ($0 Prime/$59 Spend) @ Amazon AU",
-      "source": "Ozbargain.com.au",
-      "url": "https://www.ozbargain.com.au/node/986218",
-      "date": "2026-11-28T01:10:03Z"
-    },
-    {
-      "title": "Day I confronted the face of evil: This man's company hosted Motherless, a vile website of sex crimes and paedophile chatrooms that led to rape and murder. Now GUY ADAMS tracks him down....",
-      "source": "Dailymail.com",
-      "url": "https://www.dailymail.com/news/article-16327531/evil-company-hosted-Motherless-vile-website-sex-crimes-GUY-ADAMS-tracks-down.html",
-      "date": "2026-11-28T01:00:49Z"
-    },
-    {
-      "title": "Israeli bank lets customers buy Bitcoin but charges them 2% to get in and 2% to get out",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/israeli-bank-lets-customers-buy-bitcoin-but-charges-them-2-to-get-in-and-2-to-get-out/",
-      "date": "2026-11-28T00:50:45Z"
-    },
-    {
-      "title": "3 US Financial Stocks Retail Investors Are Watching For Higher Cash Yields",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/925ac1e09f7e17a0",
-      "date": "2026-11-28T00:44:27Z"
-    },
-    {
-      "title": "Top 10 Casinos en Ligne (2026) – Sites Fiables & Légaux",
-      "source": "Learningjquery.com",
-      "url": "https://learningjquery.com/2026/11/top-10-casinos-en-ligne-2026-sites-fiables-legaux",
-      "date": "2026-11-28T00:35:13Z"
-    },
-    {
-      "title": "Butter, ghee prices may surge as milk fat shortage squeezes supplies",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/industry/butter-ghee-prices-may-surge-as-milk-fat-shortage-squeezes-supplies-11795762281778.html",
-      "date": "2026-11-28T00:30:22Z"
-    },
-    {
-      "title": "Rock legend son’s haunting note before jumping off celeb-packed LA tower: ‘Don’t stand a chance’",
+      "title": "Trump’s ill-conceived Nvidia intervention can’t save the AI trade from a market reckoning",
       "source": "New York Post",
-      "url": "https://nypost.com/2026/11/27/us-news/chris-kacher-left-haunting-message-before-jumping-off-sierra-towers-in-los-angeles/",
-      "date": "2026-11-28T00:11:42Z"
+      "url": "https://nypost.com/2026/11/28/business/trump-reinstating-nvidia-ceo-jensen-huang-did-not-save-the-ai-trade-market/",
+      "date": "2026-11-29T02:06:21Z"
     },
     {
-      "title": "maxy-labs 1.1.19",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/maxy-labs/1.1.19/",
-      "date": "2026-11-28T00:09:48Z"
-    },
-    {
-      "title": "Black Caps v Australia: Will O’Rourke returns as New Zealand name fast-bowling battery for test squad",
-      "source": "New Zealand Herald",
-      "url": "https://www.nzherald.co.nz/sport/cricket/black-caps/black-caps-v-australia-will-orourke-returns-as-new-zealand-name-fast-bowling-battery-for-test-squad/EZUDIPRUCZGZ7DECLHYZ2NMX5A/",
-      "date": "2026-11-28T00:00:00Z"
-    },
-    {
-      "title": "Uncertainty-aware transactive energy management of renewable interconnected microgrids with flexible cryptocurrency mining loads",
-      "source": "Nature.com",
-      "url": "https://www.nature.com/articles/s41598-026-81046-3.pdf",
-      "date": "2026-11-28T00:00:00Z"
-    },
-    {
-      "title": "The Federal Reserve sends a troubling signal to S&P 500 investors",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/f2c35bc2b63dd093",
-      "date": "2026-11-27T23:43:44Z"
-    },
-    {
-      "title": "Aishwarya Rai Bachchan and Abhishek Bachchan twin on night out; couple pose for stunning pictures with Shaina NC",
+      "title": "Girl assaulted at bus stand in Indore over tea",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/aishwarya-rai-bachchan-and-abhishek-bachchan-twin-on-night-out-couple-pose-for-stunning-pictures-with-shaina-nc/articleshow/136235396.cms",
-      "date": "2026-11-27T23:18:33Z"
+      "url": "https://timesofindia.indiatimes.com/city/indore/girl-assaulted-at-bus-stand-in-indore-over-tea/articleshow/136258266.cms",
+      "date": "2026-11-29T01:56:35Z"
+    },
+    {
+      "title": "81-year-old childhood friend of PM Modi bought 2,810-sqm Bhayandar plot in 1989, saw his name deleted from land records in 2007; after 19-year battle, meeting PM in Sept and 10 hearings, revenue dept ",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/mumbai/81-year-old-childhood-friend-of-pm-modi-bought-2810-sqm-bhayandar-plot-in-1989-saw-his-name-deleted-from-land-records-in-2007-after-19-year-battle-meeting-pm-in-sept-and-10-hearings-revenue-dept-restores-his-name/articleshow/136258174.cms",
+      "date": "2026-11-29T01:53:39Z"
+    },
+    {
+      "title": "How many times a year do bald eagles mate?",
+      "source": "Lifesciencesworld.com",
+      "url": "https://www.lifesciencesworld.com/how-many-times-a-year-do-bald-eagles-mate/",
+      "date": "2026-11-29T01:46:45Z"
+    },
+    {
+      "title": "One Nation support surges in Victoria, as the state turns conservative",
+      "source": "ABC News (AU)",
+      "url": "https://www.abc.net.au/news/2026-11-29/one-nation-victoria-state-election-performance/107436414",
+      "date": "2026-11-29T01:46:01Z"
+    },
+    {
+      "title": "Coinbase assures clients assets are safe amid AI cryptography rumors",
+      "source": "Crypto Briefing",
+      "url": "https://cryptobriefing.com/coinbase-client-assets-safe-ai-cryptography-rumors/",
+      "date": "2026-11-29T01:35:40Z"
+    },
+    {
+      "title": "France searching for sole as stocks in overfished Channel collapse",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/world/europe/france-searching-for-sole-as-stocks-in-overfished-channel-collapse/articleshow/136258173.cms",
+      "date": "2026-11-29T01:35:40Z"
+    },
+    {
+      "title": "Coinbase reassures client asset safety amid AI cryptography rumors",
+      "source": "Crypto Briefing",
+      "url": "https://cryptobriefing.com/coinbase-reassures-client-asset-safety-amid-ai-cryptography-rumors/",
+      "date": "2026-11-29T01:32:40Z"
+    },
+    {
+      "title": "Trump-backed World Liberty crypto token falls around 50% overnight: What we know so far",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/trumpbacked-world-liberty-crypto-token-falls-around-50-overnight-what-we-know-so-far-11795914486833.html",
+      "date": "2026-11-29T01:13:17Z"
+    },
+    {
+      "title": "Binance shifts $500M USDC into SAFU, returns 7,500 BTC to treasury",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/6abf111626a686ae",
+      "date": "2026-11-29T00:58:02Z"
+    },
+    {
+      "title": "Bank of Japan Official Wants Stablecoins Wired to Central Bank Money",
+      "source": "Dcforecasts.com",
+      "url": "https://www.dcforecasts.com/blockchain-news/bank-of-japan-stablecoins-central-bank-money/",
+      "date": "2026-11-29T00:45:10Z"
     }
   ]
 }

@@ -4,192 +4,198 @@
     {
       "name": "10Y Treasury",
       "yield": 4.25,
-      "date": "2026-12-01T11:25:41.113674"
+      "date": "2026-12-02T17:58:09.267659"
     },
     {
       "name": "2Y Treasury",
       "yield": 4.75,
-      "date": "2026-12-01T11:25:41.113682"
+      "date": "2026-12-02T17:58:09.267669"
     }
   ],
   "bitcoin": {
-    "price": 61238,
-    "date": "2026-12-01T11:25:41.191375"
+    "price": 59480,
+    "date": "2026-12-02T17:58:09.355622"
   },
   "news": [
     {
-      "title": "Anthropic's stunning stock rebound is continuing",
+      "title": "Rental Properties Pay Rent, but Dividend Stocks Don’t Come With Repair Bills",
       "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/71f98a3a77314fc7",
-      "date": "2026-11-30T11:21:22Z"
+      "url": "https://biztoc.com/x/821eb76757b4545e",
+      "date": "2026-12-01T17:54:57Z"
     },
     {
-      "title": "Top 2 Utilities Stocks Which Could Rescue Your Portfolio This Month",
+      "title": "Claude AI Predicts When Bitcoin Could Get Back to $100,000",
       "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/6d4c4061e7925683",
-      "date": "2026-11-30T11:19:17Z"
+      "url": "https://biztoc.com/x/0734c6c1348d3a67",
+      "date": "2026-12-01T17:53:26Z"
     },
     {
-      "title": "‘Borderline espionage’? Nvidia CEO and corporate counsel will be interrogated by multiple congressional committees this week",
-      "source": "Fortune",
-      "url": "https://fortune.com/2026/11/30/borderline-espionage-nvidia-jensen-huang-tim-teter-congress-committees/",
-      "date": "2026-11-30T11:18:05Z"
+      "title": "Australian Penny Stocks To Own In December 2026",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/f3adf0771e83969c",
+      "date": "2026-12-01T17:53:19Z"
     },
     {
-      "title": "Stocks moving the most today: Live updates",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/30/stocks-moving-the-most-today-live-updates.html",
-      "date": "2026-11-30T11:11:50Z"
+      "title": "Nvidia Stocks Rise 3.25% as Nemotron 4 Open Models Debut",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/20ec8ec595987922",
+      "date": "2026-12-01T17:53:01Z"
     },
     {
-      "title": "SpaceX and Tesla reportedly in merger talks, could form major Bitcoin treasury",
-      "source": "Crypto Briefing",
-      "url": "https://cryptobriefing.com/spacex-and-tesla-reportedly-in-merger-talks-could-form-major-bitcoin-treasury/",
-      "date": "2026-11-30T11:04:53Z"
+      "title": "Said on Its Q3 Earnings Call",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/e25165cc2f23d2d3",
+      "date": "2026-12-01T17:53:00Z"
     },
     {
-      "title": "Explained: Could AI break RSA-2048, an encryption protecting modern banking",
+      "title": "3 Dividend Stocks to Buy Before 2027",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/b94b97a5b33742ce",
+      "date": "2026-12-01T17:52:38Z"
+    },
+    {
+      "title": "Are Grain Markets Underestimating Supply Risks? | Presented by CME Group",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/b3a33c35ee5345f5",
+      "date": "2026-12-01T17:48:28Z"
+    },
+    {
+      "title": "Can Bitcoin Rebound From Its Latest Sell-Off? | Presented by CME Group",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/0bbfd2cdd2fc2646",
+      "date": "2026-12-01T17:47:56Z"
+    },
+    {
+      "title": "Cerebras Stock Jumps 25% as Nvidia Deal Targets AI Agents",
+      "source": "Bitcoinfoundation.org",
+      "url": "https://bitcoinfoundation.org/news/ai/cerebras-stock-jumps-25-as-nvidia-deal-targets-ai-agents/",
+      "date": "2026-12-01T17:46:20Z"
+    },
+    {
+      "title": "Silver Outlook 2026 for Pakistan: Industrial Use and Investment Case Explained",
+      "source": "Bitcoinfoundation.org",
+      "url": "https://bitcoinfoundation.org/news/analysis/silver-outlook-2026-for-pakistan-industrial-use-and-investment-case-explained/",
+      "date": "2026-12-01T17:44:00Z"
+    },
+    {
+      "title": "Binance Says Withdrawal Issue Is Fixed, Expects Queue to Clear in 20 Minutes",
+      "source": "Bitcoinfoundation.org",
+      "url": "https://bitcoinfoundation.org/news/cex/binance-says-withdrawal-issue-is-fixed-expects-queue-to-clear-in-20-minutes/",
+      "date": "2026-12-01T17:43:33Z"
+    },
+    {
+      "title": "How to Stop Living Paycheck to Paycheck When Your Business Is Already Working",
+      "source": "Addicted2success.com",
+      "url": "https://addicted2success.com/wealth/how-to-stop-living-paycheck-to-paycheck/",
+      "date": "2026-12-01T17:36:40Z"
+    },
+    {
+      "title": "Jack Crypto Casino Welcome Boost and VIP Rakeback: How They Work",
+      "source": "Bitcoinfoundation.org",
+      "url": "https://bitcoinfoundation.org/news/crypto-casino/jack-crypto-casino-welcome-boost-and-vip-rakeback-how-they-work/",
+      "date": "2026-12-01T17:36:39Z"
+    },
+    {
+      "title": "American Bitcoin Stock Rallies as Hut 8 Deal Could Unlock $460 Million",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/846ebc6e375deb4e",
+      "date": "2026-12-01T17:36:21Z"
+    },
+    {
+      "title": "Mandya District police will begin taluk-level AgriGold scam victim document verification drive from today",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/mysuru/mandya-district-police-will-begin-taluk-level-agrigold-scam-victim-document-verification-drive-from-today/articleshow/136342921.cms",
+      "date": "2026-12-01T17:35:10Z"
+    },
+    {
+      "title": "Elon Musk helped spread a rumor that an AI lab had cracked online banking’s encryption. Then Anthropic warned about the locks meant to replace it",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/49f83ffb2521afb6",
+      "date": "2026-12-01T17:32:47Z"
+    },
+    {
+      "title": "Bitcoin gets a respite, rallies past $60,000 as it dodges quantum threats",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/4af2c471b8bf6a75",
+      "date": "2026-12-01T17:32:43Z"
+    },
+    {
+      "title": "Did Army detonate lead azide to clear land for Iowa data center?",
+      "source": "Snopes.com",
+      "url": "https://www.snopes.com/news/2026/12/01/iowa-lead-detonation-data-center/",
+      "date": "2026-12-01T17:31:00Z"
+    },
+    {
+      "title": "Equities find traction in cash mkt; Nov's avg daily turnover at 5-mth high",
       "source": "Business Standard",
-      "url": "https://www.business-standard.com/technology/tech-news/explained-could-ai-break-rsa-2048-an-encryption-protecting-modern-banking-126113000795_1.html",
-      "date": "2026-11-30T11:04:48Z"
+      "url": "https://www.business-standard.com/markets/news/equities-find-traction-in-cash-mkt-nov-s-avg-daily-turnover-at-5-mth-high-126120101384_1.html",
+      "date": "2026-12-01T17:26:32Z"
     },
     {
-      "title": "‘Bond 26’ Casting Rumor Suggests an Unexpected Actor Could Join Robert Pattinson",
-      "source": "Inside the Magic",
-      "url": "https://insidethemagic.net/2026/11/james-bond-26-q-casting-rumor-emerges-following-robert-pattinson-announcement-dr1/",
-      "date": "2026-11-30T11:04:31Z"
-    },
-    {
-      "title": "Stock Market Today: Dow, S&P 500, Nasdaq 100 Futures Rise as Tech Stocks Gain Ground",
+      "title": "These 3 Financial Stocks Just Gave Dividend Investors a Raise",
       "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/1a70db885d7428b7",
-      "date": "2026-11-30T11:04:28Z"
+      "url": "https://biztoc.com/x/f618cc572a958210",
+      "date": "2026-12-01T17:23:34Z"
     },
     {
-      "title": "Halogen lists Malaysia’s first Shariah Bitcoin ETF on Bursa Malaysia",
-      "source": "Crypto Briefing",
-      "url": "https://cryptobriefing.com/halogen-shariah-bitcoin-etf-bursa-malaysia/",
-      "date": "2026-11-30T11:04:27Z"
+      "title": "Crude Oil Rises Sharply; ISM Manufacturing PMI Tops Estimates - NVIDIA (NASDAQ:NVDA), 707 Cayman Holdings…",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/4f14a18dbc9beeec",
+      "date": "2026-12-01T17:21:27Z"
     },
     {
-      "title": "Strategy, Metaplanet exit MSCI indexes while holding 895,000 BTC combined",
-      "source": "Crypto Briefing",
-      "url": "https://cryptobriefing.com/strategy-metaplanet-exit-msci-indexes-bitcoin/",
-      "date": "2026-11-30T11:04:06Z"
+      "title": "Why Nebius Group Stock Is Surging Today After a Steep November Selloff",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/c3df5782b497e41c",
+      "date": "2026-12-01T17:21:16Z"
     },
     {
-      "title": "Taurus Shani Horoscope Today, 1 December 2026: Jupiter in Magha as Shani Asks You to Stop Delaying an Old Regret",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/astrology/horoscope/taurus-shani-horoscope-today-1-december-2026-jupiter-in-magha-as-shani-asks-you-to-stop-delaying-an-old-regret/articleshow/136292883.cms",
-      "date": "2026-11-30T11:02:39Z"
+      "title": "Elon Musk helped spread a rumor that an AI lab had cracked online banking’s encryption. Then Anthropic warned about the locks meant to replace it",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/12/01/elon-musk-rsa-encryption-rumor-anthropic-claude-post-quantum-lattice-cryptography/",
+      "date": "2026-12-01T17:20:09Z"
     },
     {
-      "title": "Bitcoin’s worst month this year exposes a troubling pattern around Wall Street’s opening bell",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/bitcoins-worst-month-this-year-exposes-a-troubling-pattern-around-wall-streets-opening-bell/",
-      "date": "2026-11-30T11:00:52Z"
+      "title": "Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/markets/bitcoin-stalls-614k-iran-strike-fears-push-oil-2-week-high",
+      "date": "2026-12-01T17:09:16Z"
     },
     {
-      "title": "Has Substack Stalled?",
-      "source": "New York Magazine",
-      "url": "https://nymag.com/intelligencer/article/substack-hamish-mckenzie-emily-sundberg-max-stein.html",
-      "date": "2026-11-30T11:00:30Z"
+      "title": "Do financial services debt funds fit into your investment portfolio?",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/finance/personal-finance/do-financial-services-debt-funds-fit-into-your-investment-portfolio-126120101396_1.html",
+      "date": "2026-12-01T17:08:35Z"
     },
     {
-      "title": "261 Cyber Monday deals you'll regret treating like they'll still be there on Tuesday",
-      "source": "Business Insider",
-      "url": "https://www.businessinsider.com/guides/deals/best-cyber-monday-deals-2026-11-30",
-      "date": "2026-11-30T11:00:01Z"
+      "title": "Citi Trends Q3 Earnings Call Highlights",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/a036f0f21ee107d5",
+      "date": "2026-12-01T17:08:14Z"
     },
     {
-      "title": "Trump allies are battling over an ‘extinction-level event’ for U.S. hemp industry",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/30/trump-hemp-ban-lobbying.html",
-      "date": "2026-11-30T11:00:01Z"
+      "title": "Padres Reportedly Interested In Rafael Devers As Trade Rumors Swirl",
+      "source": "Baseballnow.com",
+      "url": "https://www.baseballnow.com/2026/12/01/padres-reportedly-interested-in-rafael-devers-as-trade-rumors-swirl",
+      "date": "2026-12-01T17:07:59Z"
     },
     {
-      "title": "Kiodo Brings Avant-Garde Fashion to Rome’s Piazza del Fico",
-      "source": "WWD",
-      "url": "https://wwd.com/fashion-news/fashion-scoops/kiodo-boutique-rome-emerging-fashion-designers-1239417564/",
-      "date": "2026-11-30T11:00:00Z"
+      "title": "Childhood Health and Close Parent Bonds Linked to More Gratitude Among 202,898 Adults in 22 Countries",
+      "source": "Medical Daily",
+      "url": "https://www.medicaldaily.com/childhood-experiences-adult-gratitude-global-study-481918",
+      "date": "2026-12-01T17:07:40Z"
     },
     {
-      "title": "Trump Media Is in a World of Trouble",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/trump-media-is-in-a-world-of-trouble/",
-      "date": "2026-11-30T11:00:00Z"
+      "title": "Cathie Wood Says Bitcoin Could Withstand AI Hacks Better Than Banks",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/b8ce1e8d543311e1",
+      "date": "2026-12-01T17:07:19Z"
     },
     {
-      "title": "US trade gap in goods balloons to nearly $150B as demand for AI equipment booms",
-      "source": "New York Post",
-      "url": "https://nypost.com/2026/11/30/business/us-trade-gap-in-goods-balloons-to-nearly-150b-as-demand-for-ai-equipment-booms/",
-      "date": "2026-11-30T11:00:00Z"
-    },
-    {
-      "title": "Rupee rebounds 70 paise to 92.30; logs best monthly gain in 8 years",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/rupee-rebounds-70-paise-to-92-30-logs-best-monthly-gain-in-8-years/articleshow/136292074.cms",
-      "date": "2026-11-30T10:57:42Z"
-    },
-    {
-      "title": "Tokenized equity holders on Solana jump 26.9% to a record 2.2 million",
-      "source": "Crypto Briefing",
-      "url": "https://cryptobriefing.com/solana-tokenized-equity-holders-record-2-2-million/",
-      "date": "2026-11-30T10:55:59Z"
-    },
-    {
-      "title": "US tech stocks set to rise at end of bruising month - Financial Times",
-      "source": "Slashdot.org",
-      "url": "https://slashdot.org/firehose.pl?op=view&id=186913269",
-      "date": "2026-11-30T10:53:45Z"
-    },
-    {
-      "title": "Anthropic's major stock rebound continues",
-      "source": "Yahoo Entertainment",
-      "url": "https://finance.yahoo.com/markets/stocks/article/anthropics-stunning-stock-rebound-is-continuing-105302372.html",
-      "date": "2026-11-30T10:53:02Z"
-    },
-    {
-      "title": "Wall Street is in a tug-of-war over where stocks go next",
-      "source": "Business Insider",
-      "url": "https://www.businessinsider.com/stock-market-outlook-where-does-sp500-go-next-ai-crash-2026-11",
-      "date": "2026-11-30T10:50:01Z"
-    },
-    {
-      "title": "Giant AI stock listings undercut support for US stocks",
-      "source": "RTE",
-      "url": "https://www.rte.ie/news/business/2026/1130/1601133-giant-ai-stock-listings-undercut-support-for-us-stocks/",
-      "date": "2026-11-30T10:47:55Z"
-    },
-    {
-      "title": "Bitcoin short-term holders sit 26% underwater, a level tied to past market bottoms",
-      "source": "Crypto Briefing",
-      "url": "https://cryptobriefing.com/bitcoin-short-term-holders-26-percent-losses/",
-      "date": "2026-11-30T10:43:51Z"
-    },
-    {
-      "title": "Taurus Horoscope Today, December 01, 2026: Prioritise family time and review major household expenses",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/astrology/horoscope/taurus-horoscope-today-december-01-2026-prioritise-family-time-and-review-major-household-expenses/articleshow/136291890.cms",
-      "date": "2026-11-30T10:43:45Z"
-    },
-    {
-      "title": "Bitcoin Treasury Company Capital B Cut Its Average Cost by €5,557 in 2026",
-      "source": "Dcforecasts.com",
-      "url": "https://www.dcforecasts.com/bitcoin-news/bitcoin-treasury-company-capital-b-average-cost-2026/",
-      "date": "2026-11-30T10:40:13Z"
-    },
-    {
-      "title": "Rupee logs best month in eight years on foreign inflows, lower oil and RBI restraint",
-      "source": "Economictimes.com",
-      "url": "https://m.economictimes.com/markets/forex/forex-news/rupee-logs-best-month-in-eight-years-on-foreign-inflows-lower-oil-and-rbi-restraint/articleshow/136291869.cms",
-      "date": "2026-11-30T10:37:37Z"
-    },
-    {
-      "title": "cryptoadvance-specter 2.4.0",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/cryptoadvance-specter/2.4.0/",
-      "date": "2026-11-30T10:35:04Z"
+      "title": "SpaceX, CoreWeave tap structured deals as AI financing shifts beyond bonds",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/c71ce3e210597744",
+      "date": "2026-12-01T17:02:15Z"
     }
   ]
 }

@@ -4,198 +4,198 @@
     {
       "name": "10Y Treasury",
       "yield": 4.25,
-      "date": "2026-12-02T17:58:09.267659"
+      "date": "2026-12-03T21:57:34.757410"
     },
     {
       "name": "2Y Treasury",
       "yield": 4.75,
-      "date": "2026-12-02T17:58:09.267669"
+      "date": "2026-12-03T21:57:34.757420"
     }
   ],
   "bitcoin": {
-    "price": 59480,
-    "date": "2026-12-02T17:58:09.355622"
+    "price": 53538,
+    "date": "2026-12-03T21:57:34.826850"
   },
   "news": [
     {
-      "title": "Rental Properties Pay Rent, but Dividend Stocks Don’t Come With Repair Bills",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/821eb76757b4545e",
-      "date": "2026-12-01T17:54:57Z"
+      "title": "Wall Street ends mixed as Nvidia weighs on Nasdaq",
+      "source": "Free Malaysia Today",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/03/wall-street-ends-mixed-as-nvidia-weighs-on-nasdaq",
+      "date": "2026-12-02T21:53:07Z"
     },
     {
-      "title": "Claude AI Predicts When Bitcoin Could Get Back to $100,000",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/0734c6c1348d3a67",
-      "date": "2026-12-01T17:53:26Z"
+      "title": "Nvidia's 3% Drop Drags S&P 500 Down",
+      "source": "Newser",
+      "url": "https://www.newser.com/story/400991/nvidias-3-drop-drags-sp-500-down.html",
+      "date": "2026-12-02T21:52:00Z"
     },
     {
-      "title": "Australian Penny Stocks To Own In December 2026",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/f3adf0771e83969c",
-      "date": "2026-12-01T17:53:19Z"
-    },
-    {
-      "title": "Nvidia Stocks Rise 3.25% as Nemotron 4 Open Models Debut",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/20ec8ec595987922",
-      "date": "2026-12-01T17:53:01Z"
-    },
-    {
-      "title": "Said on Its Q3 Earnings Call",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/e25165cc2f23d2d3",
-      "date": "2026-12-01T17:53:00Z"
-    },
-    {
-      "title": "3 Dividend Stocks to Buy Before 2027",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/b94b97a5b33742ce",
-      "date": "2026-12-01T17:52:38Z"
-    },
-    {
-      "title": "Are Grain Markets Underestimating Supply Risks? | Presented by CME Group",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/b3a33c35ee5345f5",
-      "date": "2026-12-01T17:48:28Z"
-    },
-    {
-      "title": "Can Bitcoin Rebound From Its Latest Sell-Off? | Presented by CME Group",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/0bbfd2cdd2fc2646",
-      "date": "2026-12-01T17:47:56Z"
-    },
-    {
-      "title": "Cerebras Stock Jumps 25% as Nvidia Deal Targets AI Agents",
-      "source": "Bitcoinfoundation.org",
-      "url": "https://bitcoinfoundation.org/news/ai/cerebras-stock-jumps-25-as-nvidia-deal-targets-ai-agents/",
-      "date": "2026-12-01T17:46:20Z"
-    },
-    {
-      "title": "Silver Outlook 2026 for Pakistan: Industrial Use and Investment Case Explained",
-      "source": "Bitcoinfoundation.org",
-      "url": "https://bitcoinfoundation.org/news/analysis/silver-outlook-2026-for-pakistan-industrial-use-and-investment-case-explained/",
-      "date": "2026-12-01T17:44:00Z"
-    },
-    {
-      "title": "Binance Says Withdrawal Issue Is Fixed, Expects Queue to Clear in 20 Minutes",
-      "source": "Bitcoinfoundation.org",
-      "url": "https://bitcoinfoundation.org/news/cex/binance-says-withdrawal-issue-is-fixed-expects-queue-to-clear-in-20-minutes/",
-      "date": "2026-12-01T17:43:33Z"
-    },
-    {
-      "title": "How to Stop Living Paycheck to Paycheck When Your Business Is Already Working",
-      "source": "Addicted2success.com",
-      "url": "https://addicted2success.com/wealth/how-to-stop-living-paycheck-to-paycheck/",
-      "date": "2026-12-01T17:36:40Z"
-    },
-    {
-      "title": "Jack Crypto Casino Welcome Boost and VIP Rakeback: How They Work",
-      "source": "Bitcoinfoundation.org",
-      "url": "https://bitcoinfoundation.org/news/crypto-casino/jack-crypto-casino-welcome-boost-and-vip-rakeback-how-they-work/",
-      "date": "2026-12-01T17:36:39Z"
-    },
-    {
-      "title": "American Bitcoin Stock Rallies as Hut 8 Deal Could Unlock $460 Million",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/846ebc6e375deb4e",
-      "date": "2026-12-01T17:36:21Z"
-    },
-    {
-      "title": "Mandya District police will begin taluk-level AgriGold scam victim document verification drive from today",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/mysuru/mandya-district-police-will-begin-taluk-level-agrigold-scam-victim-document-verification-drive-from-today/articleshow/136342921.cms",
-      "date": "2026-12-01T17:35:10Z"
-    },
-    {
-      "title": "Elon Musk helped spread a rumor that an AI lab had cracked online banking’s encryption. Then Anthropic warned about the locks meant to replace it",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/49f83ffb2521afb6",
-      "date": "2026-12-01T17:32:47Z"
-    },
-    {
-      "title": "Bitcoin gets a respite, rallies past $60,000 as it dodges quantum threats",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/4af2c471b8bf6a75",
-      "date": "2026-12-01T17:32:43Z"
-    },
-    {
-      "title": "Did Army detonate lead azide to clear land for Iowa data center?",
-      "source": "Snopes.com",
-      "url": "https://www.snopes.com/news/2026/12/01/iowa-lead-detonation-data-center/",
-      "date": "2026-12-01T17:31:00Z"
-    },
-    {
-      "title": "Equities find traction in cash mkt; Nov's avg daily turnover at 5-mth high",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/equities-find-traction-in-cash-mkt-nov-s-avg-daily-turnover-at-5-mth-high-126120101384_1.html",
-      "date": "2026-12-01T17:26:32Z"
-    },
-    {
-      "title": "These 3 Financial Stocks Just Gave Dividend Investors a Raise",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/f618cc572a958210",
-      "date": "2026-12-01T17:23:34Z"
-    },
-    {
-      "title": "Crude Oil Rises Sharply; ISM Manufacturing PMI Tops Estimates - NVIDIA (NASDAQ:NVDA), 707 Cayman Holdings…",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/4f14a18dbc9beeec",
-      "date": "2026-12-01T17:21:27Z"
-    },
-    {
-      "title": "Why Nebius Group Stock Is Surging Today After a Steep November Selloff",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/c3df5782b497e41c",
-      "date": "2026-12-01T17:21:16Z"
-    },
-    {
-      "title": "Elon Musk helped spread a rumor that an AI lab had cracked online banking’s encryption. Then Anthropic warned about the locks meant to replace it",
-      "source": "Fortune",
-      "url": "https://fortune.com/2026/12/01/elon-musk-rsa-encryption-rumor-anthropic-claude-post-quantum-lattice-cryptography/",
-      "date": "2026-12-01T17:20:09Z"
-    },
-    {
-      "title": "Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high",
+      "title": "NSA urges immediate shift to quantum-resistant security after AI breakthroughs",
       "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/markets/bitcoin-stalls-614k-iran-strike-fears-push-oil-2-week-high",
-      "date": "2026-12-01T17:09:16Z"
+      "url": "https://cointelegraph.com/news/nsa-shift-quantum-resistant-security-ai-breakthroughs",
+      "date": "2026-12-02T21:46:10Z"
     },
     {
-      "title": "Do financial services debt funds fit into your investment portfolio?",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/finance/personal-finance/do-financial-services-debt-funds-fit-into-your-investment-portfolio-126120101396_1.html",
-      "date": "2026-12-01T17:08:35Z"
+      "title": "Tiger Woods bonds with Kai Trump during golf date with girlfriend Vanessa after opening up about rehab",
+      "source": "Page Six",
+      "url": "https://pagesix.com/2026/12/02/celebrity-news/tiger-woods-bonds-with-kai-trump-and-vanessa-trump-during-golf-outing/",
+      "date": "2026-12-02T21:35:06Z"
     },
     {
-      "title": "Citi Trends Q3 Earnings Call Highlights",
+      "title": "Wall Street ends mixed; Nvidia weighs on Nasdaq",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/world/wall-street-us-stocks-ai-nvidia-nasdaq-6600321",
+      "date": "2026-12-02T21:34:20Z"
+    },
+    {
+      "title": "Brazil probes former economy minister over alleged crypto Ponzi scheme: Report",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/brazil-probes-former-economy-minister-alleged-crypto-ponzi-scheme-report",
+      "date": "2026-12-02T21:33:40Z"
+    },
+    {
+      "title": "In 1958, Warren Buffett bought his modest Omaha home for just $31,500 after negotiating down the $52,500 asking price; he spent nearly 70 years there, saying, 'My family and I gained 52 years of terri",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/world/us/in-1958-warren-buffett-bought-his-modest-omaha-home-for-just-31500-after-negotiating-down-the-52500-asking-price-he-spent-nearly-70-years-there-saying-my-family-and-i-gained-52-years-of-terrific-memories/articleshow/136391104.cms",
+      "date": "2026-12-02T21:31:27Z"
+    },
+    {
+      "title": "A look at Warren Buffett's life as an investor and philanthropist, by the numbers",
+      "source": "Abcnews.com",
+      "url": "https://abcnews.com/US/wireStory/warren-buffetts-life-investor-philanthropist-numbers-138613268",
+      "date": "2026-12-02T21:26:41Z"
+    },
+    {
+      "title": "Nvidia Testimony Continues",
       "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/a036f0f21ee107d5",
-      "date": "2026-12-01T17:08:14Z"
+      "url": "https://biztoc.com/x/59ac81c19ed45ffe",
+      "date": "2026-12-02T21:24:34Z"
     },
     {
-      "title": "Padres Reportedly Interested In Rafael Devers As Trade Rumors Swirl",
-      "source": "Baseballnow.com",
-      "url": "https://www.baseballnow.com/2026/12/01/padres-reportedly-interested-in-rafael-devers-as-trade-rumors-swirl",
-      "date": "2026-12-01T17:07:59Z"
+      "title": "James Bond’s New M? Former Marvel Star Wants the Job in Robert Pattinson Reboot",
+      "source": "ComicBook.com",
+      "url": "https://comicbook.com/movies/news/james-bonds-new-m-former-marvel-star-wants-the-job-in-robert-pattinson-reboot/",
+      "date": "2026-12-02T21:23:38Z"
     },
     {
-      "title": "Childhood Health and Close Parent Bonds Linked to More Gratitude Among 202,898 Adults in 22 Countries",
-      "source": "Medical Daily",
-      "url": "https://www.medicaldaily.com/childhood-experiences-adult-gratitude-global-study-481918",
-      "date": "2026-12-01T17:07:40Z"
+      "title": "US market ends mixed as Nvidia slips, Amgen lifts healthcare stocks",
+      "source": "Economictimes.com",
+      "url": "https://m.economictimes.com/markets/us-stocks/wall-street-guide/us-market-ends-mixed-as-nvidia-slips-amgen-lifts-healthcare-stocks/articleshow/136391162.cms",
+      "date": "2026-12-02T21:22:24Z"
     },
     {
-      "title": "Cathie Wood Says Bitcoin Could Withstand AI Hacks Better Than Banks",
+      "title": "Warren Buffett was Wall Street's last great teacher. Here's what he taught me.",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/warren-buffett-investing-life-lessons-berkshire-hathaway-2026-12",
+      "date": "2026-12-02T21:16:32Z"
+    },
+    {
+      "title": "The Record Bitcoin ETF Exodus Isn’t Entirely What It Looks Like, Analysts Say",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/384446/record-bitcoin-etf-exodus-isnt-entirely-what-it-looks-like-analysts",
+      "date": "2026-12-02T21:16:04Z"
+    },
+    {
+      "title": "After November climb, Dalal Street takes it easy, sensex down 1.4k pts",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/after-november-climb-dalal-street-takes-it-easy-sensex-down-1-4k-pts/articleshow/136391156.cms",
+      "date": "2026-12-02T21:15:52Z"
+    },
+    {
+      "title": "What made Warren Buffett, the Oracle of Omaha, a once-in-a-lifetime investor?",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/warren-buffett-investing-strategy/",
+      "date": "2026-12-02T21:12:19Z"
+    },
+    {
+      "title": "4 Unstoppable Pharma and Snack Stocks Built for Decades of Safe Dividends",
       "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/b8ce1e8d543311e1",
-      "date": "2026-12-01T17:07:19Z"
+      "url": "https://biztoc.com/x/afc82be44547928c",
+      "date": "2026-12-02T21:12:16Z"
     },
     {
-      "title": "SpaceX, CoreWeave tap structured deals as AI financing shifts beyond bonds",
+      "title": "Bitcoin Above $90,000 in 2027? AI Sell-Off Could Help, CoinShares Says",
       "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/c71ce3e210597744",
-      "date": "2026-12-01T17:02:15Z"
+      "url": "https://biztoc.com/x/1b9b7aaa456791a6",
+      "date": "2026-12-02T21:09:30Z"
+    },
+    {
+      "title": "MGM CEO Bill Hornbuckle: U.S. Policy Is Driving Away Visitors",
+      "source": "Skift",
+      "url": "https://skift.com/2026/12/02/mgm-ceo-bill-hornbuckle-u-s-policy-is-driving-away-visitors/",
+      "date": "2026-12-02T21:01:21Z"
+    },
+    {
+      "title": "Trump-backed USD1 returns stolen millions to Binance while investors pull $331 million from the stablecoin",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/trump-backed-usd1-returns-stolen-millions-to-binance-while-investors-pull-331-million-from-the-stablecoin/",
+      "date": "2026-12-02T21:00:06Z"
+    },
+    {
+      "title": "I spent an evening grappling with combs and bobbins at a 'Pints and Ponytails' event in Dublin",
+      "source": "TheJournal.ie",
+      "url": "https://www.thejournal.ie/rockin-the-suburbs-pints-and-ponytails-7245304-Dec2026/",
+      "date": "2026-12-02T21:00:05Z"
+    },
+    {
+      "title": "Binance Serves North Korean Hackers a Court Order Via 23,444 Tiny Bitcoin Payments",
+      "source": "Slashdot.org",
+      "url": "https://yro.slashdot.org/story/26/12/02/2041233/binance-serves-north-korean-hackers-a-court-order-via-23444-tiny-bitcoin-payments",
+      "date": "2026-12-02T21:00:00Z"
+    },
+    {
+      "title": "Englishman behind World Cup fairytale reveals All Blacks-inspired secrets of incredible rise - and lifts lid on what it is like to share touchline with Thomas Tuchel",
+      "source": "Dailymail.com",
+      "url": "https://www.dailymail.com/sport/football/article-16340325/Englishman-World-Cup-fairytale-reveals-Blacks-inspired-secrets-incredible-rise-lifts-lid-like-share-touchline-Thomas-Tuchel.html",
+      "date": "2026-12-02T20:58:18Z"
+    },
+    {
+      "title": "What Bitcoin’s New Quantum-Resistant Transactions Mean for Holders",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/58b5ff8d4c1efa33",
+      "date": "2026-12-02T20:57:03Z"
+    },
+    {
+      "title": "Mastercard Just Raised Its Dividend 15%. Here’s How It Stacks Up Against Visa",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/d43d0d8f279a72aa",
+      "date": "2026-12-02T20:56:49Z"
+    },
+    {
+      "title": "4 Boring Dividend Stocks That Quietly Pay Shareholders Every 90 Days",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/730ae8767f38e6c7",
+      "date": "2026-12-02T20:56:42Z"
+    },
+    {
+      "title": "The 10-Year Treasury Yield Is Back Above 5%, and That’s a Warning Sign for Stocks",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/3d931c746b3bce8d",
+      "date": "2026-12-02T20:56:42Z"
+    },
+    {
+      "title": "DocuSign Could Swing $1.59 Billion In Value After Earnings - Kroger (NYSE:KR), Docusign (NASDAQ:DOCU), UiPath…",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/3b73f147d0d797de",
+      "date": "2026-12-02T20:54:30Z"
+    },
+    {
+      "title": "So You Want to Change Your Life",
+      "source": "Themarginalian.org",
+      "url": "https://www.themarginalian.org/2026/12/02/so-you-want-to-change-your-life/",
+      "date": "2026-12-02T20:54:18Z"
+    },
+    {
+      "title": "We Analyzed 13F Filings: 5 Most Popular AI Stocks on Wall Street",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/04ca973a3ee5bee4",
+      "date": "2026-12-02T20:41:49Z"
+    },
+    {
+      "title": "Despite Turmoil in AI Bonds & Stocks, Near-Exponential AI Spending Growth Continues. Why we Watch it Closely",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/234e70a0e3668ea2",
+      "date": "2026-12-02T20:39:37Z"
     }
   ]
 }

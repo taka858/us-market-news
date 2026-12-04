@@ -4,198 +4,186 @@
     {
       "name": "10Y Treasury",
       "yield": 4.25,
-      "date": "2026-12-03T21:57:34.757410"
+      "date": "2026-12-04T11:24:18.349239"
     },
     {
       "name": "2Y Treasury",
       "yield": 4.75,
-      "date": "2026-12-03T21:57:34.757420"
+      "date": "2026-12-04T11:24:18.349247"
     }
   ],
   "bitcoin": {
-    "price": 53538,
-    "date": "2026-12-03T21:57:34.826850"
+    "price": 51278,
+    "date": "2026-12-04T11:24:18.424807"
   },
   "news": [
     {
-      "title": "Wall Street ends mixed as Nvidia weighs on Nasdaq",
-      "source": "Free Malaysia Today",
-      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/03/wall-street-ends-mixed-as-nvidia-weighs-on-nasdaq",
-      "date": "2026-12-02T21:53:07Z"
-    },
-    {
-      "title": "Nvidia's 3% Drop Drags S&P 500 Down",
-      "source": "Newser",
-      "url": "https://www.newser.com/story/400991/nvidias-3-drop-drags-sp-500-down.html",
-      "date": "2026-12-02T21:52:00Z"
-    },
-    {
-      "title": "NSA urges immediate shift to quantum-resistant security after AI breakthroughs",
+      "title": "Quantum fears flare as 650 BTC moves after nearly 17 years of dormancy",
       "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/nsa-shift-quantum-resistant-security-ai-breakthroughs",
-      "date": "2026-12-02T21:46:10Z"
+      "url": "https://cointelegraph.com/news/bitcoin-miner-moves-300-btc-17-years-of-dormancy-cryptographic-concerns",
+      "date": "2026-12-03T11:23:21Z"
     },
     {
-      "title": "Tiger Woods bonds with Kai Trump during golf date with girlfriend Vanessa after opening up about rehab",
-      "source": "Page Six",
-      "url": "https://pagesix.com/2026/12/02/celebrity-news/tiger-woods-bonds-with-kai-trump-and-vanessa-trump-during-golf-outing/",
-      "date": "2026-12-02T21:35:06Z"
-    },
-    {
-      "title": "Wall Street ends mixed; Nvidia weighs on Nasdaq",
-      "source": "CNA",
-      "url": "https://www.channelnewsasia.com/world/wall-street-us-stocks-ai-nvidia-nasdaq-6600321",
-      "date": "2026-12-02T21:34:20Z"
-    },
-    {
-      "title": "Brazil probes former economy minister over alleged crypto Ponzi scheme: Report",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/brazil-probes-former-economy-minister-alleged-crypto-ponzi-scheme-report",
-      "date": "2026-12-02T21:33:40Z"
-    },
-    {
-      "title": "In 1958, Warren Buffett bought his modest Omaha home for just $31,500 after negotiating down the $52,500 asking price; he spent nearly 70 years there, saying, 'My family and I gained 52 years of terri",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/world/us/in-1958-warren-buffett-bought-his-modest-omaha-home-for-just-31500-after-negotiating-down-the-52500-asking-price-he-spent-nearly-70-years-there-saying-my-family-and-i-gained-52-years-of-terrific-memories/articleshow/136391104.cms",
-      "date": "2026-12-02T21:31:27Z"
-    },
-    {
-      "title": "A look at Warren Buffett's life as an investor and philanthropist, by the numbers",
-      "source": "Abcnews.com",
-      "url": "https://abcnews.com/US/wireStory/warren-buffetts-life-investor-philanthropist-numbers-138613268",
-      "date": "2026-12-02T21:26:41Z"
-    },
-    {
-      "title": "Nvidia Testimony Continues",
+      "title": "Bitcoin tumbles as NSA warning sparks crypto security fears",
       "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/59ac81c19ed45ffe",
-      "date": "2026-12-02T21:24:34Z"
+      "url": "https://biztoc.com/x/f0e07a3b28b39d83",
+      "date": "2026-12-03T11:22:07Z"
     },
     {
-      "title": "James Bond’s New M? Former Marvel Star Wants the Job in Robert Pattinson Reboot",
-      "source": "ComicBook.com",
-      "url": "https://comicbook.com/movies/news/james-bonds-new-m-former-marvel-star-wants-the-job-in-robert-pattinson-reboot/",
-      "date": "2026-12-02T21:23:38Z"
+      "title": "Warren Buffett told investors in 2019 not to panic over the national debt. Six years later he warned ‘fiscal folly’ could wipe out paper money’s value",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/12/03/warren-buffett-national-debt-fiscal-warning-spending-berkshire-hathaway/",
+      "date": "2026-12-03T11:21:08Z"
     },
     {
-      "title": "US market ends mixed as Nvidia slips, Amgen lifts healthcare stocks",
-      "source": "Economictimes.com",
-      "url": "https://m.economictimes.com/markets/us-stocks/wall-street-guide/us-market-ends-mixed-as-nvidia-slips-amgen-lifts-healthcare-stocks/articleshow/136391162.cms",
-      "date": "2026-12-02T21:22:24Z"
+      "title": "Bitcoin slumps over 10% on US encryption alert",
+      "source": "Digital Journal",
+      "url": "https://www.digitaljournal.com/article/bitcoin-slumps-over-10-on-us-encryption-alert/",
+      "date": "2026-12-03T11:15:10Z"
     },
     {
-      "title": "Warren Buffett was Wall Street's last great teacher. Here's what he taught me.",
-      "source": "Business Insider",
-      "url": "https://www.businessinsider.com/warren-buffett-investing-life-lessons-berkshire-hathaway-2026-12",
-      "date": "2026-12-02T21:16:32Z"
+      "title": "Jack Champion, Percy Hynes White, Isaac Kragten, Romy Weltman, Dani Kind & Steven Ogg Cast In ‘Letting Go’, Filming Underway",
+      "source": "Deadline",
+      "url": "https://deadline.com/2026/12/jack-champion-percy-hynes-white-cast-letting-go-canada-1237239392/",
+      "date": "2026-12-03T11:14:33Z"
     },
     {
-      "title": "The Record Bitcoin ETF Exodus Isn’t Entirely What It Looks Like, Analysts Say",
+      "title": "Algorand Rallies Double-Digits as Fears of AI Threat to Encryption Rattle Crypto",
       "source": "Decrypt",
-      "url": "https://decrypt.co/384446/record-bitcoin-etf-exodus-isnt-entirely-what-it-looks-like-analysts",
-      "date": "2026-12-02T21:16:04Z"
+      "url": "https://decrypt.co/384463/algorand-rallies-double-digits-as-fears-of-ai-threat-to-encryption-rattle-crypto",
+      "date": "2026-12-03T11:11:40Z"
     },
     {
-      "title": "After November climb, Dalal Street takes it easy, sensex down 1.4k pts",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/after-november-climb-dalal-street-takes-it-easy-sensex-down-1-4k-pts/articleshow/136391156.cms",
-      "date": "2026-12-02T21:15:52Z"
+      "title": "You can now have Film looks, Real-Time LUTs and cinema video for your Lumix GX80",
+      "source": "43rumors.com",
+      "url": "https://www.43rumors.com/you-can-now-have-film-looks-real-time-luts-and-cinema-video-for-your-lumix-gx80/",
+      "date": "2026-12-03T11:09:48Z"
     },
     {
-      "title": "What made Warren Buffett, the Oracle of Omaha, a once-in-a-lifetime investor?",
-      "source": "CBS News",
-      "url": "https://www.cbsnews.com/news/warren-buffett-investing-strategy/",
-      "date": "2026-12-02T21:12:19Z"
-    },
-    {
-      "title": "4 Unstoppable Pharma and Snack Stocks Built for Decades of Safe Dividends",
+      "title": "Union Pacific Volumes Jump 10% as Merger Finances Strengthen",
       "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/afc82be44547928c",
-      "date": "2026-12-02T21:12:16Z"
+      "url": "https://biztoc.com/x/a2588b0c2f1d1a77",
+      "date": "2026-12-03T11:09:21Z"
     },
     {
-      "title": "Bitcoin Above $90,000 in 2027? AI Sell-Off Could Help, CoinShares Says",
+      "title": "The NSA just issued a chilling security warning. CrowdStrike, Cloudflare and Palo Alto Networks stocks are soaring",
       "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/1b9b7aaa456791a6",
-      "date": "2026-12-02T21:09:30Z"
+      "url": "https://biztoc.com/x/48102c8278ae38d1",
+      "date": "2026-12-03T11:09:10Z"
     },
     {
-      "title": "MGM CEO Bill Hornbuckle: U.S. Policy Is Driving Away Visitors",
-      "source": "Skift",
-      "url": "https://skift.com/2026/12/02/mgm-ceo-bill-hornbuckle-u-s-policy-is-driving-away-visitors/",
-      "date": "2026-12-02T21:01:21Z"
+      "title": "Bitcoin Crashes Below $54,000 as Satoshi-Era Wallets Wake Up: Who Really Sold?",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/6c1ea7732f1ff640",
+      "date": "2026-12-03T11:07:47Z"
     },
     {
-      "title": "Trump-backed USD1 returns stolen millions to Binance while investors pull $331 million from the stablecoin",
+      "title": "Infleqtion Stock Extends Rally As Investors Pile Into Quantum Computing Stocks",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/bfea24a42c41a75c",
+      "date": "2026-12-03T11:07:27Z"
+    },
+    {
+      "title": "Bitcoin Has Lost 52 Percent of Its Value. One Expert Predicts a Far Bigger Reversal in 2027",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/d47edc24e3c2bfc9",
+      "date": "2026-12-03T11:06:36Z"
+    },
+    {
+      "title": "The Best Christmas Gift",
+      "source": "Indiancatholicmatters.org",
+      "url": "https://www.indiancatholicmatters.org/the-best-christmas-gift/",
+      "date": "2026-12-03T11:01:10Z"
+    },
+    {
+      "title": "Sex, spies and AI supremacy: Senate set to grill Nvidia’s Jensen Huang in first public testimony",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/politics/sex-spies-ai-supremacy-senate-grill-nvidia-jensen-huang-first-public-testimony",
+      "date": "2026-12-03T11:00:59Z"
+    },
+    {
+      "title": "Bitcoin can outperform stocks and still make an investment portfolio worse",
       "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/trump-backed-usd1-returns-stolen-millions-to-binance-while-investors-pull-331-million-from-the-stablecoin/",
-      "date": "2026-12-02T21:00:06Z"
+      "url": "https://cryptoslate.com/bitcoin-can-outperform-stocks-and-still-make-an-investment-portfolio-worse/",
+      "date": "2026-12-03T11:00:48Z"
     },
     {
-      "title": "I spent an evening grappling with combs and bobbins at a 'Pints and Ponytails' event in Dublin",
-      "source": "TheJournal.ie",
-      "url": "https://www.thejournal.ie/rockin-the-suburbs-pints-and-ponytails-7245304-Dec2026/",
-      "date": "2026-12-02T21:00:05Z"
+      "title": "The spy who loved me (allegedly): Jensen Huang’s China links go deeper than affair, congressman claims",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/12/03/jensen-huang-china-links-affair-congressman-claims/",
+      "date": "2026-12-03T11:00:28Z"
     },
     {
-      "title": "Binance Serves North Korean Hackers a Court Order Via 23,444 Tiny Bitcoin Payments",
-      "source": "Slashdot.org",
-      "url": "https://yro.slashdot.org/story/26/12/02/2041233/binance-serves-north-korean-hackers-a-court-order-via-23444-tiny-bitcoin-payments",
-      "date": "2026-12-02T21:00:00Z"
+      "title": "It’s ‘C-SPAN theater’: Lessons for Jensen Huang from CEOs who’ve testified before Congress",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/12/03/jensen-huang-nvidia-testify-congress-lessons-ceos/",
+      "date": "2026-12-03T11:00:08Z"
     },
     {
-      "title": "Englishman behind World Cup fairytale reveals All Blacks-inspired secrets of incredible rise - and lifts lid on what it is like to share touchline with Thomas Tuchel",
+      "title": "The Machines Started Attacking Each Other, and Your Bank Is in the Middle",
+      "source": "Activistpost.com",
+      "url": "https://activistpost.com/the-machines-started-attacking-each-other-and-your-bank-is-in-the-middle/",
+      "date": "2026-12-03T11:00:00Z"
+    },
+    {
+      "title": "Unarmed and Disarming Peace through Interreligious Dialogue",
+      "source": "Indiancatholicmatters.org",
+      "url": "https://www.indiancatholicmatters.org/unarmed-and-disarming-peace-through-interreligious-dialogue/",
+      "date": "2026-12-03T10:56:31Z"
+    },
+    {
+      "title": "AI giants, tech companies urge organizations to adopt post-quantum cryptography 'as soon as possible'",
+      "source": "CBC News",
+      "url": "https://www.cbc.ca/news/world/us-ai-tech-cryptography-joint-warning-9.7446062",
+      "date": "2026-12-03T10:55:36Z"
+    },
+    {
+      "title": "D-Wave Quantum Stock Is Surging Thursday: What's Going On? - D-Wave Quantum (NASDAQ:QBTS)",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/0198b16438840a09",
+      "date": "2026-12-03T10:52:07Z"
+    },
+    {
+      "title": "Stock Market Today: Dow, S&P 500 Futures Decline as Scott Bessent Touts 'Unequivocal Success' in Iran's O",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/718cff92f950356f",
+      "date": "2026-12-03T10:52:04Z"
+    },
+    {
+      "title": "Elon Musk says Bitcoin is safe ‘for now’ as cryptography concerns spread",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/d31521e2a1d49b1f",
+      "date": "2026-12-03T10:51:43Z"
+    },
+    {
+      "title": "U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/8a6515d7b1b1e476",
+      "date": "2026-12-03T10:51:37Z"
+    },
+    {
+      "title": "4 surprising investments that show Warren Buffett was willing to bend his own rules",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/warren-buffett-surprising-investments-berkshire-hathaway-silver-petrochina-byd-alphabet-2026-12",
+      "date": "2026-12-03T10:50:01Z"
+    },
+    {
+      "title": "Museum claims Roman and Greek sculptures promote 'racist ideas' about faces",
       "source": "Dailymail.com",
-      "url": "https://www.dailymail.com/sport/football/article-16340325/Englishman-World-Cup-fairytale-reveals-Blacks-inspired-secrets-incredible-rise-lifts-lid-like-share-touchline-Thomas-Tuchel.html",
-      "date": "2026-12-02T20:58:18Z"
+      "url": "https://www.dailymail.com/news/article-16341559/museum-Roman-Greek-sculptures-promote-racist-ideas.html",
+      "date": "2026-12-03T10:49:28Z"
     },
     {
-      "title": "What Bitcoin’s New Quantum-Resistant Transactions Mean for Holders",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/58b5ff8d4c1efa33",
-      "date": "2026-12-02T20:57:03Z"
+      "title": "Washington’s Post-Quantum Encryption Alert Had a Line Bitcoin Sellers Skipped",
+      "source": "Dcforecasts.com",
+      "url": "https://www.dcforecasts.com/bitcoin-news/post-quantum-encryption-alert-bitcoin-nsa/",
+      "date": "2026-12-03T10:46:13Z"
     },
     {
-      "title": "Mastercard Just Raised Its Dividend 15%. Here’s How It Stacks Up Against Visa",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/d43d0d8f279a72aa",
-      "date": "2026-12-02T20:56:49Z"
-    },
-    {
-      "title": "4 Boring Dividend Stocks That Quietly Pay Shareholders Every 90 Days",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/730ae8767f38e6c7",
-      "date": "2026-12-02T20:56:42Z"
-    },
-    {
-      "title": "The 10-Year Treasury Yield Is Back Above 5%, and That’s a Warning Sign for Stocks",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/3d931c746b3bce8d",
-      "date": "2026-12-02T20:56:42Z"
-    },
-    {
-      "title": "DocuSign Could Swing $1.59 Billion In Value After Earnings - Kroger (NYSE:KR), Docusign (NASDAQ:DOCU), UiPath…",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/3b73f147d0d797de",
-      "date": "2026-12-02T20:54:30Z"
-    },
-    {
-      "title": "So You Want to Change Your Life",
-      "source": "Themarginalian.org",
-      "url": "https://www.themarginalian.org/2026/12/02/so-you-want-to-change-your-life/",
-      "date": "2026-12-02T20:54:18Z"
-    },
-    {
-      "title": "We Analyzed 13F Filings: 5 Most Popular AI Stocks on Wall Street",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/04ca973a3ee5bee4",
-      "date": "2026-12-02T20:41:49Z"
-    },
-    {
-      "title": "Despite Turmoil in AI Bonds & Stocks, Near-Exponential AI Spending Growth Continues. Why we Watch it Closely",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/234e70a0e3668ea2",
-      "date": "2026-12-02T20:39:37Z"
+      "title": "Budhi Gandaki’s endless wait",
+      "source": "Peoplesreview.com.np",
+      "url": "https://peoplesreview.com.np/2026/12/03/budhi-gandakis-endless-wait/",
+      "date": "2026-12-03T10:45:00Z"
     }
   ]
 }

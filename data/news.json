@@ -4,186 +4,192 @@
     {
       "name": "10Y Treasury",
       "yield": 4.25,
-      "date": "2026-12-08T07:59:30.440409"
+      "date": "2026-12-09T07:25:29.388760"
     },
     {
       "name": "2Y Treasury",
       "yield": 4.75,
-      "date": "2026-12-08T07:59:30.440415"
+      "date": "2026-12-09T07:25:29.388771"
     }
   ],
   "bitcoin": {
-    "price": 47574,
-    "date": "2026-12-08T07:59:30.502899"
+    "price": 48291,
+    "date": "2026-12-09T07:25:29.500189"
   },
   "news": [
     {
-      "title": "3 Japanese Growth Stocks With At Least 22% Earnings Growth",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/136a957a1883851e",
-      "date": "2026-12-07T07:59:08Z"
+      "title": "Erector Set Inventor A.C. Gilbert Won Olympic Gold After Officials Banned His Pole, Then Sold Kids Real Uranium",
+      "source": "Lockergnome.com",
+      "url": "https://lockergnome.com/ac-gilbert-erector-set-olympic-gold-electric-eye-uranium/",
+      "date": "2026-12-08T07:22:42Z"
     },
     {
-      "title": "Nasdaq Dips Over 2% As Nvidia Shares Plunge; Investor Sentiment Weakens, Fear & Greed Index In ‘Fear’ Zone -…",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/881eabf0bdecbe5d",
-      "date": "2026-12-07T07:59:05Z"
-    },
-    {
-      "title": "$20 Million Prediction Market Fight Erupts Over Satoshi Nakamoto Bitcoin Wallet Move; Analytics Platform…",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/cd19503443f14972",
-      "date": "2026-12-07T07:59:01Z"
-    },
-    {
-      "title": "5 Stock Picks Last Week From Wall Street's Most Accurate Analysts",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/ac1822504ef804c9",
-      "date": "2026-12-07T07:58:55Z"
-    },
-    {
-      "title": "Toll Brothers, Modexus And 3 Stocks To Watch Heading Into Monday",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/8029af86f2d6b7f0",
-      "date": "2026-12-07T07:58:48Z"
-    },
-    {
-      "title": "Explained: Why eMudhra, Saksoft, other cybersecurity stocks rallied up to 15% on Monday",
+      "title": "I plan to sell my Rs 21.8 lakh 2BHK flat in Malad West. How to save LTCG tax?",
       "source": "Economictimes.com",
-      "url": "https://m.economictimes.com/markets/stocks/news/emudhra-saksoft-other-cybersecurity-stocks-rally-up-to-15/articleshow/136519398.cms",
-      "date": "2026-12-07T07:54:25Z"
+      "url": "https://m.economictimes.com/wealth/tax/i-plan-to-sell-my-rs-21-8-lakh-2bhk-flat-in-malad-west-how-to-save-ltcg-tax/articleshow/136551675.cms",
+      "date": "2026-12-08T07:18:09Z"
     },
     {
-      "title": "Smarter Web Company Stock Goes Debt-Free as 805 Bitcoin Repay Coinbase",
+      "title": "Bitcoin 'Shockwaves' Spark Cryptocurrency Implosion",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/cc093f60bdc89b74",
+      "date": "2026-12-08T07:14:50Z"
+    },
+    {
+      "title": "Bitcoin bust is a sideshow to Wall Street’s new casino economy",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/4542e3238c64090c",
+      "date": "2026-12-08T07:14:05Z"
+    },
+    {
+      "title": "‘The Real Opportunity’ Goes Far Beyond Bitcoin: Kevin O’Leary Forecasts a 2027 Crypto ‘Turning Point’",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/7a998e92f91c5694",
+      "date": "2026-12-08T07:13:37Z"
+    },
+    {
+      "title": "Cupid, Kaynes Technology among 19 smallcap stocks to report rising profits for 4 straight quarters",
+      "source": "Economictimes.com",
+      "url": "https://m.economictimes.com/markets/stocks/news/cupid-kaynes-technology-among-19-smallcap-stocks-to-report-rising-profits-for-4-straight-quarters/small-universe/slideshow/136551921.cms",
+      "date": "2026-12-08T07:09:36Z"
+    },
+    {
+      "title": "Do birds have funerals?",
+      "source": "Lifesciencesworld.com",
+      "url": "https://www.lifesciencesworld.com/do-birds-have-funerals/",
+      "date": "2026-12-08T07:08:11Z"
+    },
+    {
+      "title": "Dexus Shares Rise 2.6% as Property Stocks Find Support After RBA Leaves the Cash Rate Unchanged at 4.85%",
+      "source": "Ibtimes.com.au",
+      "url": "https://www.ibtimes.com.au/dexus-shares-rise-rba-rate-pause-1880037",
+      "date": "2026-12-08T07:01:13Z"
+    },
+    {
+      "title": "PDI Gold Shares Rise 2.6% to $5.05 as West African Gold Developer Builds Momentum After Guinea Permit Approval",
+      "source": "Ibtimes.com.au",
+      "url": "https://www.ibtimes.com.au/pdi-gold-shares-rise-guinea-mining-permits-1880041",
+      "date": "2026-12-08T06:58:40Z"
+    },
+    {
+      "title": "Bitcoin developers propose new security upgrade as cryptography fears rock markets",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/eb65c14c9256b79f",
+      "date": "2026-12-08T06:58:39Z"
+    },
+    {
+      "title": "Emerald Resources Shares Climb 2.8% to Day's High as Gold Miner Readies Dingo Range Build in Western Australia",
+      "source": "Ibtimes.com.au",
+      "url": "https://www.ibtimes.com.au/emerald-resources-shares-dingo-range-mine-development-1880045",
+      "date": "2026-12-08T06:57:51Z"
+    },
+    {
+      "title": "L1 Group Shares Gain 3.1% as Fund Manager Built From the Platinum Merger Extends Its Run on a Flat ASX Session",
+      "source": "Ibtimes.com.au",
+      "url": "https://www.ibtimes.com.au/l1-group-shares-merger-driven-turnaround-1880047",
+      "date": "2026-12-08T06:54:38Z"
+    },
+    {
+      "title": "Yancoal Shares Rally 3.8% as Coal Miners Catch a Broad Bid While the ASX 200 Ends Flat After RBA Holds Rates",
+      "source": "Ibtimes.com.au",
+      "url": "https://www.ibtimes.com.au/yancoal-shares-rise-coal-prices-australia-1880051",
+      "date": "2026-12-08T06:53:40Z"
+    },
+    {
+      "title": "Can you rehydrate cement?",
+      "source": "Lifesciencesworld.com",
+      "url": "https://www.lifesciencesworld.com/can-you-rehydrate-cement/",
+      "date": "2026-12-08T06:53:34Z"
+    },
+    {
+      "title": "Dyno Nobel Shares Climb 3.9% to Session High as Explosives Maker Outruns a Flat ASX 200 on RBA Decision Day",
+      "source": "Ibtimes.com.au",
+      "url": "https://www.ibtimes.com.au/dyno-nobel-shares-rise-mining-stocks-1880053",
+      "date": "2026-12-08T06:52:39Z"
+    },
+    {
+      "title": "ASX 200 Slips to 9,135.8 as RBA Holds Rates at 18-Year High and Cyber Scares Rattle Woolworths and Megaport",
+      "source": "Ibtimes.com.au",
+      "url": "https://www.ibtimes.com.au/asx-200-flat-rba-holds-rates-cyber-incidents-1880059",
+      "date": "2026-12-08T06:51:54Z"
+    },
+    {
+      "title": "Mercury NZ Shares Jump 5.4% to Top the ASX 200 Leaderboard as Renewable Power Producer Shrugs Off Flat Market",
+      "source": "Ibtimes.com.au",
+      "url": "https://www.ibtimes.com.au/mercury-nz-shares-lead-asx-200-1880057",
+      "date": "2026-12-08T06:51:06Z"
+    },
+    {
+      "title": "USC Basketball Long Road Trip Begins at Musselman’s Alma Mater",
+      "source": "Roundtable.io",
+      "url": "https://roundtable.io/sports/ncaa/usc/mbb/usc-basketball-long-road-trip-begins-at-musselman-s-alma-mater",
+      "date": "2026-12-08T06:46:34Z"
+    },
+    {
+      "title": "Fidelity Bitcoin ETF Draws $340.4M, Its Biggest Day Since January",
       "source": "Dcforecasts.com",
-      "url": "https://www.dcforecasts.com/bitcoin-news/smarter-web-company-stock-debt-free-805-bitcoin-sale/",
-      "date": "2026-12-07T07:44:36Z"
+      "url": "https://www.dcforecasts.com/bitcoin-news/fidelity-bitcoin-etf-fbtc-inflow-december-2026/",
+      "date": "2026-12-08T06:44:24Z"
     },
     {
-      "title": "What is the most needy cat?",
-      "source": "Lifesciencesworld.com",
-      "url": "https://www.lifesciencesworld.com/what-is-the-most-needy-cat/",
-      "date": "2026-12-07T07:30:07Z"
-    },
-    {
-      "title": "Warren Buffett built one of the world’s greatest fortunes but didn’t live to see the ‘Buffett Rule’ make millionaires pay more taxes",
-      "source": "Fortune",
-      "url": "https://fortune.com/2026/12/07/warren-buffett-death-billionaire-fortune-buffett-rule-barack-obama-millionaire-minimum-tax-capital-gains-wealth-inequality/",
-      "date": "2026-12-07T07:30:00Z"
-    },
-    {
-      "title": "Supreme Court Issues Notice On Plea Challenging Appointments Of CEC Gyanesh Kumar & Two Election Commissioners - Live Law",
-      "source": "Google News",
-      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZFkzYUwzVGhUOEFwSl91bGYzeEVhaGJTenFlVllrNk40VnJKUWpWQkV3c2hfdWdZR1NhMlJpcXdZbVNoS3dYSnB3M1UwRFF4U0dwY19GMk5qX3pXeWRoZExuMWJqSHVPbVJfbDZQN1dycGhSdDNXV2RCb1RSaHZYVWQ3anJudzREbFF5akVpc0lVRzJobFEzLVV1QTk5UWJBbHNQbGtNWDJUSGhGTVVCNFdfZWdOTmdQYTFhaHpWNnhzc3UzRmtDaHMwaC1vV0MtS0k4TW1pOTk2MTgxZTdMY1dyaUxFTDJvMkE?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jBvJprsVHR2NfeK4-gLKHPgVb3-nRkwqZCs1UjWZMvx8BQvY_EmGPQpFCcPkqwkxnJ9p2iV1AQybfuI-ED7ItJVJJSBXEAA",
-      "date": "2026-12-07T07:29:22Z"
-    },
-    {
-      "title": "Almost round-the-clock: US stocks start 23-hour trading",
+      "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
       "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/a8bfb9db86289c2e",
-      "date": "2026-12-07T07:29:06Z"
+      "url": "https://biztoc.com/x/fb23bb821082daa0",
+      "date": "2026-12-08T06:43:48Z"
     },
     {
-      "title": "India bonds steady as traders await Fed decision",
-      "source": "The Times of India",
-      "url": "https://navbharattimesprint.indiatimes.com/india-bonds-steady-as-traders-await-fed-decision/articleshow/136515332.cms",
-      "date": "2026-12-07T07:28:49Z"
+      "title": "Asian shares edge higher as AI concerns weigh; oil, Aussie dollar fall - Reuters",
+      "source": "Slashdot.org",
+      "url": "https://slashdot.org/firehose.pl?op=view&id=186999921",
+      "date": "2026-12-08T06:32:48Z"
     },
     {
-      "title": "Bitcoin Rallies as AI Companies Seek to Ease Encryption Fears",
+      "title": "Bitcoin’s quantum security push moves from developer proposals to Wall Street’s infrastructure",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/bitcoins-quantum-security-push-moves-from-developer-proposals-to-wall-streets-infrastructure/",
+      "date": "2026-12-08T06:30:54Z"
+    },
+    {
+      "title": "Musk says bitcoin holders needn’t panic over quantum threats, BlackRock and others back Bitcoin’s security push, and more",
       "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/8a6dd444a5ebacd1",
-      "date": "2026-12-07T07:28:47Z"
+      "url": "https://biztoc.com/x/a22dc2fd2ae74d04",
+      "date": "2026-12-08T06:28:49Z"
     },
     {
-      "title": "Asian Stocks Mixed as Wall Street Launches 23-Hour Trading",
+      "title": "Stock Market: Will S&P 500 Open Up or Down Today? - State Street SPDR S&P 500 ETF Trust (ARCA:SPY)",
       "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/885defcc229ba851",
-      "date": "2026-12-07T07:28:42Z"
+      "url": "https://biztoc.com/x/e931179064d32c25",
+      "date": "2026-12-08T06:28:26Z"
     },
     {
-      "title": "The European Public Prosecutor’s Office feud, the floom and the “parajudicial town crier,” Samaras and Dora, the meetings with MPs, and Eurobank’s share capital increase",
-      "source": "Protothema.gr",
-      "url": "https://en.protothema.gr/2026/12/07/the-european-public-prosecutors-office-feud-the-floom-and-the-parajudicial-town-crier-samaras-and-dora-the-meetings-with-mps-and-eurobanks-share-capital-increas/",
-      "date": "2026-12-07T07:27:00Z"
+      "title": "Classical music listening in 2026",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/9884530637921789",
+      "date": "2026-12-08T06:28:23Z"
     },
     {
-      "title": "Can you keep a fox as a pet?",
-      "source": "Lifesciencesworld.com",
-      "url": "https://www.lifesciencesworld.com/can-you-keep-a-fox-as-a-pet/",
-      "date": "2026-12-07T07:22:23Z"
+      "title": "Bitcoin slump is testing its 'Tinkerbell effect,' says Deutsche Bank. Here's what to watch",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/0bf82ffe00b8fc9c",
+      "date": "2026-12-08T06:28:20Z"
     },
     {
-      "title": "Editorial: Military Training For National Service Personnel Is Good But…",
-      "source": "Thechronicle.com.gh",
-      "url": "https://thechronicle.com.gh/editorial-military-training-for-national-service-personnel-is-good-but/",
-      "date": "2026-12-07T07:21:45Z"
-    },
-    {
-      "title": "Bitcoin sinks to near three-year low: Why Warren Buffett never believed in the crypto giant",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/business/international-business/bitcoin-sinks-to-near-three-year-low-why-warren-buffett-never-believed-in-the-crypto-giant/articleshow/136518350.cms",
-      "date": "2026-12-07T07:18:41Z"
-    },
-    {
-      "title": "NALCO targets export gains as Middle East alumina demand recovers",
+      "title": "Nilgiris tea manufacturers face mounting financial stress as auction prices fall",
       "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/companies/nalco-targets-export-gains-as-middle-east-alumina-demand-recovers/article71786028.ece",
-      "date": "2026-12-07T07:18:15Z"
+      "url": "https://www.thehindubusinessline.com/economy/agri-business/nilgiris-tea-manufacturers-face-mounting-financial-stress-as-auction-prices-fall/article71790180.ece",
+      "date": "2026-12-08T06:26:54Z"
     },
     {
-      "title": "fama-french-factors added to PyPI",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/fama-french-factors/",
-      "date": "2026-12-07T07:17:56Z"
+      "title": "Fund repayments near 200 billion liras, Şimşek says",
+      "source": "Hurriyet Daily News",
+      "url": "https://www.hurriyetdailynews.com/fund-repayments-near-200-billion-liras-simsek-says-230281",
+      "date": "2026-12-08T06:13:11Z"
     },
     {
-      "title": "Wall Street never sleeps: US stocks begin 23-hour trading",
-      "source": "RTE",
-      "url": "https://www.rte.ie/news/business/2026/1207/1601914-23-hour-trade/",
-      "date": "2026-12-07T07:15:57Z"
-    },
-    {
-      "title": "Taiwan stocks slide as Nvidia reviews shipments, AI outlook weakens",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/748ae3ae11d561c4",
-      "date": "2026-12-07T07:13:38Z"
-    },
-    {
-      "title": "Indian stocks set for modest 2027 gains as macro support fades, Nomura says",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/markets/stock-markets/indian-stocks-set-for-modest-2027-gains-as-macro-support-fades-nomura-says/article71786014.ece",
-      "date": "2026-12-07T07:05:16Z"
-    },
-    {
-      "title": "James Bond's second battle: Business leaders face a new battle too when they have to fill the shoes of a legend",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/opinion/online-views/business-leaders-face-a-second-battle-like-robert-pattinson-as-james-bond-replace-a-legend-11796378917750.html",
-      "date": "2026-12-07T07:00:38Z"
-    },
-    {
-      "title": "India bonds seen rising as Treasury yields dip on weak US data",
-      "source": "The Times of India",
-      "url": "https://navbharattimesprint.indiatimes.com/india-bonds-seen-rising-as-treasury-yields-dip-on-weak-us-data/articleshow/136512796.cms",
-      "date": "2026-12-07T06:59:15Z"
-    },
-    {
-      "title": "Why do birds never shut up?",
-      "source": "Lifesciencesworld.com",
-      "url": "https://www.lifesciencesworld.com/why-do-birds-never-shut-up/",
-      "date": "2026-12-07T06:56:55Z"
-    },
-    {
-      "title": "ITGS 2026: Mahindra & Mahindra looking at further growth in Telangana: CEO Anish Shah",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/companies/itgs-2026-mahindra-mahindra-looking-at-further-growth-in-telangana-ceo-anish-shah/article71786025.ece",
-      "date": "2026-12-07T06:51:55Z"
-    },
-    {
-      "title": "Smallcap mutual funds deliver up to 29% returns in 2026. Will 2027 be another strong year?",
+      "title": "Indian bonds rally alongside Treasuries as oil slips",
       "source": "Economictimes.com",
-      "url": "https://m.economictimes.com/mf/analysis/smallcap-mutual-funds-deliver-up-to-29-returns-in-2026-will-2027-be-another-strong-year/articleshow/136517704.cms",
-      "date": "2026-12-07T06:49:00Z"
+      "url": "https://m.economictimes.com/markets/bonds/indian-bonds-rally-alongside-treasuries-as-oil-slips/articleshow/136550128.cms",
+      "date": "2026-12-08T06:08:43Z"
     }
   ]
 }

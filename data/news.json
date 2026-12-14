@@ -4,192 +4,198 @@
     {
       "name": "10Y Treasury",
       "yield": 4.25,
-      "date": "2026-12-13T09:52:39.306027"
+      "date": "2026-12-14T10:23:56.843542"
     },
     {
       "name": "2Y Treasury",
       "yield": 4.75,
-      "date": "2026-12-13T09:52:39.306042"
+      "date": "2026-12-14T10:23:56.843551"
     }
   ],
   "bitcoin": {
-    "price": 48220,
-    "date": "2026-12-13T09:52:39.380583"
+    "price": 46828,
+    "date": "2026-12-14T10:23:56.933716"
   },
   "news": [
     {
-      "title": "Weekend reading: I say, I say, ISA",
-      "source": "Monevator.com",
-      "url": "https://monevator.com/weekend-reading-i-say-i-say-isa/",
-      "date": "2026-12-12T09:45:00Z"
+      "title": "Ex-Citadel trader put up to $140K of her savings into a $29 ‘dry shampoo for clothes.’ Four months in, she has $500K in sales",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/12/13/former-citadel-trader-washwise-dry-shampoo-for-clothes/",
+      "date": "2026-12-13T10:21:00Z"
     },
     {
-      "title": "10 stocks that delivered the most consistent returns over 5 years, with up to 58% CAGR",
+      "title": "nautilus-finzdata 0.1.7",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/nautilus-finzdata/0.1.7/",
+      "date": "2026-12-13T10:20:55Z"
+    },
+    {
+      "title": "ADB, NaBFID join hands to expand infrastructure firms' access to bond financing",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/adb-nabfid-join-hands-to-expand-infrastructure-firms-access-to-bond-financing/articleshow/136698437.cms",
+      "date": "2026-12-13T10:06:24Z"
+    },
+    {
+      "title": "Are Chinese Stocks a Bargain or a Value Trap? January Brings Two Tests",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/8bad597ec97e4723",
+      "date": "2026-12-13T09:53:58Z"
+    },
+    {
+      "title": "KeyCorp Raises 2027 Return Target as Deposits Exceed Expectations",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/bad6a4de65513ec6",
+      "date": "2026-12-13T09:53:42Z"
+    },
+    {
+      "title": "Dropped, So What Is Driving Attention Now?",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/cc25c8bf6632fd1d",
+      "date": "2026-12-13T09:53:36Z"
+    },
+    {
+      "title": "lumibot 4.6.125",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/lumibot/4.6.125/",
+      "date": "2026-12-13T09:53:11Z"
+    },
+    {
+      "title": "ADB-NaBFID initiative to boost infrastructure firms' access to long-term bond financing",
       "source": "Economictimes.com",
-      "url": "https://m.economictimes.com/markets/stocks/news/10-stocks-that-delivered-the-most-consistent-returns-over-5-years-with-up-to-58-cagr/consistent-performers/slideshow/136677579.cms",
-      "date": "2026-12-12T09:39:55Z"
+      "url": "https://m.economictimes.com/industry/banking/finance/adb-nabfid-initiative-to-boost-infrastructure-firms-access-to-long-term-bond-financing/articleshow/136698192.cms",
+      "date": "2026-12-13T09:45:31Z"
     },
     {
-      "title": "Stock Watch: 5 unique stocks held by a single mutual fund in November gain up to 119% in FY27",
+      "title": "Discounts hit ₹3 lakh plus as dealers rush to clear excess inventory before 2027",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/discounts-hit-3-lakh-plus-as-dealers-rush-to-clear-excess-inventory-before-2027/article71810238.ece",
+      "date": "2026-12-13T09:42:09Z"
+    },
+    {
+      "title": "Adani Power, HAL, Vedanta among 10 best all-round wealth creators in 5 years, up to 99% CAGR",
       "source": "Economictimes.com",
-      "url": "https://m.economictimes.com/markets/stocks/news/stock-watch-5-unique-stocks-held-by-a-single-mutual-fund-in-november-gain-up-to-119-in-fy27/what-are-unique-picks/slideshow/136677398.cms",
-      "date": "2026-12-12T09:33:56Z"
+      "url": "https://m.economictimes.com/markets/stocks/news/adani-power-hal-vedanta-among-10-best-all-round-wealth-creators-in-5-years-up-to-99-cagr/all-round-wealth-creators/slideshow/136698308.cms",
+      "date": "2026-12-13T09:38:31Z"
     },
     {
-      "title": "An 8.8-Inch Gaming Tablet Built to Slip Into Smaller Bags and Jacket Pockets",
-      "source": "The Gadgeteer",
-      "url": "https://the-gadgeteer.com/2026/12/12/lenovo-legion-tab-gen-5/",
-      "date": "2026-12-12T09:30:00Z"
-    },
-    {
-      "title": "What Is NBR Crypto? $880M Market Cap Meets $290 in Daily Volume",
+      "title": "Bitcoin ETFs Pull In $570M to End Six Weeks of Outflows",
       "source": "Bitcoinfoundation.org",
-      "url": "https://bitcoinfoundation.org/news/altcoins/what-is-nbr-crypto-880m-market-cap-meets-290-in-daily-volume/",
-      "date": "2026-12-12T09:27:44Z"
+      "url": "https://bitcoinfoundation.org/news/bitcoin/bitcoin-etfs-pull-in-570m-to-end-six-weeks-of-outflows/",
+      "date": "2026-12-13T09:34:14Z"
     },
     {
-      "title": "Will AI Agents Ever Pay in Bitcoin? Brian Armstrong's Case vs. Coinbase's Data",
+      "title": "Bitget Stock Futures: New Dividend Rules Could Squeeze Short Sellers",
+      "source": "newsBTC",
+      "url": "https://www.newsbtc.com/crypto-news/bitget-stock-futures-dividend-rules/",
+      "date": "2026-12-13T09:07:05Z"
+    },
+    {
+      "title": "Inside the industrial effort to feed Halton and Hamilton residents amid rising food insecurity",
+      "source": "CBC News",
+      "url": "https://www.cbc.ca/news/canada/hamilton/food-for-life-make-the-season-kind-9.7457956",
+      "date": "2026-12-13T09:00:00Z"
+    },
+    {
+      "title": "nautilus-finzdata 0.1.6",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/nautilus-finzdata/0.1.6/",
+      "date": "2026-12-13T08:59:16Z"
+    },
+    {
+      "title": "Top 3 British Biotech Stocks To Watch In December 2026",
       "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/0b700c5f6f600736",
-      "date": "2026-12-12T09:27:25Z"
+      "url": "https://biztoc.com/x/303a522558f4ebce",
+      "date": "2026-12-13T08:51:14Z"
     },
     {
-      "title": "​Beyond the IPO buzz: How Eternal, Swiggy and 5 other new-age stocks fared since listing",
-      "source": "Economictimes.com",
-      "url": "https://m.economictimes.com/markets/stocks/news/beyond-the-ipo-buzz-how-eternal-swiggy-and-5-other-new-age-stocks-fared-since-listing/ipo-afterlife/slideshow/136677261.cms",
-      "date": "2026-12-12T09:22:41Z"
+      "title": "XRP Falls to $0.65 as $64M Liquidations Hit During Quantum Fear Rout",
+      "source": "Bitcoinfoundation.org",
+      "url": "https://bitcoinfoundation.org/news/altcoins/xrp-falls-to-0-65-as-64m-liquidations-hit-during-quantum-fear-rout/",
+      "date": "2026-12-13T08:47:34Z"
     },
     {
-      "title": "F&O Talk: 26,150 is the immediate hurdle for Nifty, says Sudeep Shah; gives Swiggy, Eternal, and 5 stocks for next week",
-      "source": "Economictimes.com",
-      "url": "https://m.economictimes.com/markets/expert-view/fo-talk-26150-is-the-immediate-hurdle-for-nifty-says-sudeep-shah-gives-swiggy-eternal-and-5-stocks-for-next-week/articleshow/136676909.cms",
-      "date": "2026-12-12T09:16:40Z"
-    },
-    {
-      "title": "Prestige Estates launches project in Mumbai, targets ₹2,500 cr revenue",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/news/real-estate/prestige-estates-launches-project-in-mumbai-targets-2500-cr-revenue/article71807106.ece",
-      "date": "2026-12-12T09:16:33Z"
-    },
-    {
-      "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report",
-      "date": "2026-12-12T09:13:00Z"
-    },
-    {
-      "title": "Retired FBI Agent Says Nancy Guthrie Is 'So Unlikely' Alive That Paying Ransom Now Would Only Buy Closure",
-      "source": "Ibtimes.com.au",
-      "url": "https://www.ibtimes.com.au/retired-fbi-agent-nancy-guthrie-ransom-closure-1880345",
-      "date": "2026-12-12T09:11:02Z"
-    },
-    {
-      "title": "RBI likely to hold rates, rupee may strengthen to 90-92: SBI Research",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/finance/news/rbi-likely-to-hold-rates-rupee-may-strengthen-to-90-92-sbi-research-126121200456_1.html",
-      "date": "2026-12-12T09:09:19Z"
-    },
-    {
-      "title": "Santa Claus rally still on despite double rate shock? Vatsal Bhuva on Nifty outlook and 3 stocks to buy",
-      "source": "Economictimes.com",
-      "url": "https://m.economictimes.com/markets/expert-view/santa-claus-rally-still-on-despite-double-rate-shock-vatsal-bhuva-on-nifty-outlook-and-3-stocks-to-buy/articleshow/136676664.cms",
-      "date": "2026-12-12T09:08:40Z"
-    },
-    {
-      "title": "Concurrent Gainers: 7 stocks that gain for 5 days in a row",
-      "source": "Economictimes.com",
-      "url": "https://m.economictimes.com/markets/stocks/news/concurrent-gainers-7-stocks-that-gain-for-5-days-in-a-row/consistent-gainers/slideshow/136676617.cms",
-      "date": "2026-12-12T08:48:25Z"
-    },
-    {
-      "title": "Le bitcoin s’effondre à cause des défaillances de sécurité : peut-il tomber à zéro ?",
-      "source": "The Conversation Africa",
-      "url": "https://theconversation.com/le-bitcoin-seffondre-a-cause-des-defaillances-de-securite-peut-il-tomber-a-zero-298531",
-      "date": "2026-12-12T08:45:40Z"
-    },
-    {
-      "title": "Eternal, RIL and Infosys among 10 stocks owned by 600 mutual funds in November",
-      "source": "Economictimes.com",
-      "url": "https://m.economictimes.com/mf/analysis/eternal-ril-and-infosys-among-10-stocks-owned-by-600-mutual-funds-in-november/most-owned-stocks-by-mutual-funds/slideshow/136676385.cms",
-      "date": "2026-12-12T08:45:27Z"
-    },
-    {
-      "title": "Lulu Group India opens 8th Bengaluru outlet in Electronic City: Check list of stores in city, nationwide tally",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/companies/news/lulu-group-india-opens-8th-bengaluru-outlet-in-electronic-city-check-list-of-stores-in-city-nationwide-tally-11797063858091.html",
-      "date": "2026-12-12T08:42:51Z"
-    },
-    {
-      "title": "Scaramucci Says Bitcoin and Ethereum Could Beat Traditional Finance on Security",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/6f6b9c5248e03307",
-      "date": "2026-12-12T08:42:27Z"
-    },
-    {
-      "title": "Breaking Bitcoin Cryptography Requires Computing Power That Does Not Exist Yet",
-      "source": "Earthdailyrecord.com",
-      "url": "https://www.earthdailyrecord.com/business/breaking-bitcoin-cryptography-requires-computing-power-that-does-not-ba2f58",
-      "date": "2026-12-12T08:41:51Z"
-    },
-    {
-      "title": "Bitcoin Difficulty Falls 7.18%, on Course for Its First Annual Drop",
+      "title": "Kraken Ended BTC Staking With 99.6% of Its Babylon Bitcoin Already Out",
       "source": "Dcforecasts.com",
-      "url": "https://www.dcforecasts.com/bitcoin-news/bitcoin-difficulty-drop-december-2026-record-cuts/",
-      "date": "2026-12-12T08:38:59Z"
+      "url": "https://www.dcforecasts.com/bitcoin-news/btc-staking-kraken-babylon-exit-90-percent/",
+      "date": "2026-12-13T08:45:40Z"
     },
     {
-      "title": "Bitcoin holders sent 99,000 BTC to exchanges as ETFs bled billions, so who was buying?",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/bitcoin-99000-btc-exchange-inflows-etf-outflows-buyers/",
-      "date": "2026-12-12T08:30:52Z"
+      "title": "nautilus-finzdata 0.1.5",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/nautilus-finzdata/0.1.5/",
+      "date": "2026-12-13T08:42:51Z"
     },
     {
-      "title": "GameStop confirms full Bitcoin exit in Q3 filing: 3,858 BTC sold for $328.7M",
-      "source": "ValueWalk",
-      "url": "https://www.valuewalk.com/gamestop-bitcoin-exit-q3-filing/",
-      "date": "2026-12-12T08:20:04Z"
+      "title": "China sets out fiscal priorities, eyes local bonds to clear overdue bills",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/world-news/china-sets-out-fiscal-priorities-eyes-local-bonds-to-clear-overdue-bills-126121300383_1.html",
+      "date": "2026-12-13T08:36:14Z"
     },
     {
-      "title": "Gold, Bitcoin, Nvidia & more: What Jefferies’ Chris Wood said in his latest GREED & fear report",
-      "source": "Economictimes.com",
-      "url": "https://m.economictimes.com/markets/stocks/news/gold-bitcoin-nvidia-amp-more-what-jefferies-chris-wood-said-in-his-latest-greed-amp-fear-report/market-outlook/slideshow/136676067.cms",
-      "date": "2026-12-12T08:14:26Z"
-    },
-    {
-      "title": "COSOL And 2 Other Australian Undervalued Tech Stocks To Own - Yahoo Finance",
-      "source": "Google News",
-      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMingFBVV95cUxNRHNibjBibThMS3JqblpsZF9EaGlHUGhtWl9UNW9vNHVRWWZLbUhVMHl4SV9mRUJ0TzZhWHpiZDQ0SlBXTVltbk1VZ1YzTmhza1NGcXdOZUthZ1BHckZVMXF2Ny1ZcldhOWRYQTFJQTVPcmkxeUMwWWlZY1JLaU9RaHFXcFhEd3BxT0dobndrb3BKcTV2Wm5XUnpleTVyUQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jD6WqkdWjwkIk9HFG128a___LnxUtFYDIKZCjOYjRkVxY4qKJEtgCumV0zmDcZDkTOSN9airdyFHUQnpJAvv-bmkRZmtwWb",
-      "date": "2026-12-12T08:12:44Z"
-    },
-    {
-      "title": "Nifty and Nifty Bank Prediction for the week 14 Dec’26 to 18 Dec’26 by BL GURU",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/multimedia/video/nifty-bank-nifty-prediction-december-14-18-2026/article71807202.ece",
-      "date": "2026-12-12T08:07:13Z"
-    },
-    {
-      "title": "Shriram Properties appoints Adimoolam Lakshmipathy as independent director",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/news/real-estate/shriram-properties-appoints-adimoolam-lakshmipathy-as-independent-director/article71807159.ece",
-      "date": "2026-12-12T07:59:39Z"
-    },
-    {
-      "title": "Omnitech Engineering, Shadowfax Technologies among top 5 stocks to rally up to 187% after weak IPO listings in 2026",
-      "source": "Economictimes.com",
-      "url": "https://m.economictimes.com/markets/stocks/news/omnitech-engineering-shadowfax-technologies-among-top-5-stocks-to-rally-up-to-187-after-weak-ipo-listings-in-2026/ipo-tracker/slideshow/136675905.cms",
-      "date": "2026-12-12T07:58:53Z"
-    },
-    {
-      "title": "3 Canadian Growth Stocks With Up To 96% Earnings Growth",
+      "title": "SCHB: The Value Rally Is Unlikely To Last",
       "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/21ab75f2d5f5fe2c",
-      "date": "2026-12-12T07:57:40Z"
+      "url": "https://biztoc.com/x/fb2fe5ad907c0ee7",
+      "date": "2026-12-13T08:35:52Z"
     },
     {
-      "title": "Radico Khaitan, Tilaknagar Industries: Why Motilal Oswal sees further upside in liquor stocks",
+      "title": "QDVO: 3 Strong Reasons For A Positive 2027",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/9195573709db3858",
+      "date": "2026-12-13T08:35:41Z"
+    },
+    {
+      "title": "Is the S&P 500 Heading Into a Bear Market? Bank of America's 10-Point Checklist Weighs In",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/6c9d41aa8935efa4",
+      "date": "2026-12-13T08:35:35Z"
+    },
+    {
+      "title": "Market Outlook: Can Nifty bulls reclaim 26,300 this week?",
       "source": "Economictimes.com",
-      "url": "https://m.economictimes.com/markets/stocks/news/radico-khaitan-tilaknagar-industries-why-motilal-oswal-sees-further-upside-in-liquor-stocks/articleshow/136675325.cms",
-      "date": "2026-12-12T07:57:02Z"
+      "url": "https://m.economictimes.com/markets/stocks/news/market-outlook-can-nifty-bulls-reclaim-26300-this-week/articleshow/136697015.cms",
+      "date": "2026-12-13T08:31:16Z"
+    },
+    {
+      "title": "Testing a used Bitcoin mining rig can now cost more than the machine’s wholesale price",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/bitcoin-mining-rigs-electricity-costs/",
+      "date": "2026-12-13T08:30:56Z"
+    },
+    {
+      "title": "From large-cap bets to tactical shorts: how equity long-short funds differ",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/equity-long-short-sif-funds-in-india-how-kotak-nuvama-and-other-amcs-differ-11797082356387.html",
+      "date": "2026-12-13T08:24:56Z"
+    },
+    {
+      "title": "Fed Raises Rates 25bp to 4.00%-4.25%, Signals More Hikes in 2027",
+      "source": "ValueWalk",
+      "url": "https://www.valuewalk.com/fed-raises-rates-25bp-december-2026/",
+      "date": "2026-12-13T08:20:04Z"
+    },
+    {
+      "title": "Petco Health and Wellness (NASDAQ:WOOF) Stock Rating Cut to Hold at Wall Street Zen",
+      "source": "MarketBeat",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-petco-health-and-wellness-nasdaq-woof-stock-rating-cut-to-hold-at-wall-street-zen-2026-12-13/",
+      "date": "2026-12-13T08:15:28Z"
+    },
+    {
+      "title": "Keysight Technologies Sees Backlog Growing as Data Center Demand Outpaces Supply",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/4caadc1d8c94f5ba",
+      "date": "2026-12-13T08:05:05Z"
+    },
+    {
+      "title": "nautilus-finzdata 0.1.4",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/nautilus-finzdata/0.1.4/",
+      "date": "2026-12-13T07:57:30Z"
+    },
+    {
+      "title": "LSU vs. Houston prediction, odds and pick for NCAA basketball",
+      "source": "ClutchPoints",
+      "url": "https://clutchpoints.com/betting/lsu-vs-houston-prediction-odds-pick-2026-ncaa-basketball-dec-13",
+      "date": "2026-12-13T07:52:47Z"
     }
   ]
 }

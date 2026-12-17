@@ -4,198 +4,198 @@
     {
       "name": "10Y Treasury",
       "yield": 4.25,
-      "date": "2026-12-16T10:02:55.886169"
+      "date": "2026-12-17T02:57:49.331712"
     },
     {
       "name": "2Y Treasury",
       "yield": 4.75,
-      "date": "2026-12-16T10:02:55.886182"
+      "date": "2026-12-17T02:57:49.331717"
     }
   ],
   "bitcoin": {
-    "price": 43783,
-    "date": "2026-12-16T10:02:56.000429"
+    "price": 44700,
+    "date": "2026-12-17T02:57:49.365297"
   },
   "news": [
     {
-      "title": "Squarespace’s CEO has gone ‘founder mode’ with coding agents for its big AI pivot",
-      "source": "Business Insider",
-      "url": "https://www.businessinsider.com/squarespace-ceo-anthony-casalena-founder-mode-ai-coding-agents-forma-2026-12",
-      "date": "2026-12-15T10:01:34Z"
+      "title": "Dollar holds ground as traders brace for more rate rises",
+      "source": "Free Malaysia Today",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/16/dollar-holds-ground-as-traders-brace-for-more-rate-rises",
+      "date": "2026-12-16T02:56:00Z"
     },
     {
-      "title": "Exxon told senators a proposed oil windfall tax would raise fuel costs",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/15/exxon-windfall-tax-iran-war-oil-profits.html",
-      "date": "2026-12-15T10:00:01Z"
-    },
-    {
-      "title": "If You Can't Beat The NIMBYs, Go Around Them: Trump Offers 47,000 Federal Acres For Data Centers; OpenAI Rents A Fracking Billionaire's Ranch",
-      "source": "Zerohedge.com",
-      "url": "https://www.zerohedge.com/markets/if-you-cant-beat-nimbys-go-around-them-trump-offers-47000-federal-acres-data-centers-openai",
-      "date": "2026-12-15T10:00:00Z"
-    },
-    {
-      "title": "Hannah Arendt In Her Time and In Ours",
-      "source": "Thenation.com",
-      "url": "https://www.thenation.com/article/society/hannah-arendt-new-biography/",
-      "date": "2026-12-15T10:00:00Z"
-    },
-    {
-      "title": "HMP Exeter Family and relationship strategy",
-      "source": "Www.gov.uk",
-      "url": "https://www.gov.uk/guidance/hmp-exeter-families-and-significant-others-strategy",
-      "date": "2026-12-15T09:59:01Z"
-    },
-    {
-      "title": "World stocks drop after Wall Street ends lower in a shaky day of trading",
-      "source": "Abcnews.com",
-      "url": "https://abcnews.com/Business/wireStory/world-stocks-drop-after-wall-street-ends-lower-138931235",
-      "date": "2026-12-15T09:58:39Z"
-    },
-    {
-      "title": "Oracle cloud sales jump; PPI ahead; Bitcoin drops",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/4749f9c788ef70cb",
-      "date": "2026-12-15T09:58:35Z"
-    },
-    {
-      "title": "India-US Trade Deal: 50 Stocks in Focus as Nations Eye $500 Billion Trade Target",
+      "title": "Oil prices bounce back from four-month low, but weak demand limits recovery",
       "source": "The Times of India",
-      "url": "https://economictimes.indiatimes.com/news/short-videos/india-us-trade-deal-50-stocks-in-focus-as-nations-eye-500-billion-trade-target/videoshow/136753919.cms",
-      "date": "2026-12-15T09:58:01Z"
+      "url": "https://timesofindia.indiatimes.com/business/international-business/oil-prices-bounce-back-from-four-month-lows-but-weak-demand-limits-recovery/articleshow/136775882.cms",
+      "date": "2026-12-16T02:54:06Z"
     },
     {
-      "title": "Is Bitcoin really dead?",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/3c31c9d95619b8ca",
-      "date": "2026-12-15T09:57:46Z"
-    },
-    {
-      "title": "Pharma, jewelry exporters seen gaining from India, US trade deal",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/pharma-jewelry-exporters-seen-gaining-from-india-us-trade-deal",
-      "date": "2026-12-15T09:52:58Z"
-    },
-    {
-      "title": "How dividend-yield funds can help steady your equity portfolio",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/how-dividend-yield-funds-can-help-steady-your-equity-portfolio-11797318320922.html",
-      "date": "2026-12-15T09:52:29Z"
-    },
-    {
-      "title": "Solana risks falling below $50 amid rising Fed rate hike expectations",
-      "source": "Coinjournal.net",
-      "url": "https://coinjournal.net/news/solana-risks-falling-below-50-amid-rising-fed-rate-hike-expectations/",
-      "date": "2026-12-15T09:42:58Z"
-    },
-    {
-      "title": "India-US Trade Deal: 50 Stocks in Focus as Nations Eye $500 Billion Trade Target",
-      "source": "The Times of India",
-      "url": "https://economictimes.indiatimes.com/news/short-videos/india-us-trade-deal-50-stocks-in-focus-as-nations-eye-500-billion-trade-target/videoshow/136753536.cms",
-      "date": "2026-12-15T09:42:01Z"
-    },
-    {
-      "title": "India Inc sees export, investment gains from US trade deal; MSMEs poised to benefit",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/economy/india-inc-sees-export-investment-gains-from-us-trade-deal-msmes-poised-to-benefit/article71817305.ece",
-      "date": "2026-12-15T09:38:43Z"
-    },
-    {
-      "title": "The Fed: 'Fix It' Until It Breaks",
-      "source": "Dailyreckoning.com",
-      "url": "https://dailyreckoning.com/post/the-fed-fix-it-until-it-breaks",
-      "date": "2026-12-15T09:38:00Z"
-    },
-    {
-      "title": "Guidance for healthcare professionals managing patients with potential exposure to per- and polyfluoroalkyl substances (PFAS)",
-      "source": "Www.gov.uk",
-      "url": "https://www.gov.uk/guidance/guidance-for-healthcare-professionals-managing-patients-with-potential-exposure-to-per-and-polyfluoroalkyl-substances-pfas",
-      "date": "2026-12-15T09:30:05Z"
-    },
-    {
-      "title": "Health information for the public on PFAS",
-      "source": "Www.gov.uk",
-      "url": "https://www.gov.uk/guidance/health-information-for-the-public-on-pfas",
-      "date": "2026-12-15T09:30:05Z"
-    },
-    {
-      "title": "Global investors stay bullish in December despite AI fears, BofA survey shows",
-      "source": "CNA",
-      "url": "https://www.channelnewsasia.com/business/global-investors-stay-bullish-in-december-despite-ai-fears-bofa-survey-shows-6717356",
-      "date": "2026-12-15T09:27:25Z"
-    },
-    {
-      "title": "beef casino 100 free spins – warum dieses casino in deutschland punkten kann",
-      "source": "Sinhalanet.net",
-      "url": "https://www.sinhalanet.net/beef-casino-100-free-spins-warum-dieses-casino-in-deutschland-punkten-kann-bf17d531",
-      "date": "2026-12-15T09:26:50Z"
-    },
-    {
-      "title": "Bewertung von Beef Casino im Praxistest für Deutschland",
-      "source": "Sinhalanet.net",
-      "url": "https://www.sinhalanet.net/bewertung-von-beef-casino-im-praxistest-fur-deutschland-df695a4f",
-      "date": "2026-12-15T09:26:34Z"
-    },
-    {
-      "title": "Can India afford to let critical services depend on one cloud?",
+      "title": "Nvidia plunges 50% from high as Huang scrutiny lingers over firm",
       "source": "Economictimes.com",
-      "url": "https://m.economictimes.com/prime/can-india-afford-to-let-critical-services-depend-on-one-cloud/primearticleshow/136752690.cms",
-      "date": "2026-12-15T09:25:08Z"
+      "url": "https://m.economictimes.com/markets/us-stocks/news/nvidia-plunges-50-from-high-as-huang-scrutiny-lingers-over-firm/articleshow/136775999.cms",
+      "date": "2026-12-16T02:51:37Z"
     },
     {
-      "title": "More hospitals, livelihood aid for endosulfan victims",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/kochi/more-hospitals-livelihood-aid-for-endosulfan-victims/articleshow/136752747.cms",
-      "date": "2026-12-15T09:14:06Z"
-    },
-    {
-      "title": "Franklin Resources Sees $4 Billion in Inflows, Stands by 2027 Outlook",
+      "title": "Cathie Wood Dumps $42.2 Million in Nvidia Stock as Smuggling Allegations Surface, Doubles Down on Crypto…",
       "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/675983f50d35a80b",
-      "date": "2026-12-15T09:11:50Z"
+      "url": "https://biztoc.com/x/97c2a37026b71be0",
+      "date": "2026-12-16T02:47:48Z"
     },
     {
-      "title": "The next generation of crypto speculators may no longer need altcoins",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/the-next-generation-of-crypto-speculators-may-no-longer-need-altcoins/",
-      "date": "2026-12-15T09:10:52Z"
+      "title": "A $210M Equity Line for a Bitcoin Treasury Company That Trades $220K a Day",
+      "source": "Dcforecasts.com",
+      "url": "https://www.dcforecasts.com/bitcoin-news/bitcoin-treasury-company-superplanet-210m-equity-line/",
+      "date": "2026-12-16T02:47:46Z"
     },
     {
-      "title": "Can capacity expansion cement UltraTech's leadership? Brokerages decode",
+      "title": "Do coyote packs have a hierarchy?",
+      "source": "Lifesciencesworld.com",
+      "url": "https://www.lifesciencesworld.com/do-coyote-packs-have-a-hierarchy/",
+      "date": "2026-12-16T02:43:34Z"
+    },
+    {
+      "title": "Oil prices edge higher after unexpected decline in US stockpiles",
       "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/can-capacity-expansion-cement-ultratech-s-leadership-brokerages-decode-126121500649_1.html",
-      "date": "2026-12-15T09:07:53Z"
+      "url": "https://www.business-standard.com/markets/commodities/oil-prices-edge-higher-after-unexpected-decline-in-us-stockpiles-126121600098_1.html",
+      "date": "2026-12-16T02:43:23Z"
     },
     {
-      "title": "Кому достанется Bitcoin после обвала? - Финам",
-      "source": "Google News",
-      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMilgFBVV95cUxPeTR5UnJ0dHNNeUlJX3ZIbWlIbG1hRTk2OUxGdmZfT3gxR3FSci1yeUJTbFhWN1dBWlFVNl9IRUk5ckxOSzgweHdGbmRkVFF1ZTBndXRDbDdlY2Nqa09ndVp4RkFncjc4d1R3TFl0b00xZFo3aXloQnV0RHJncmJnLVkydUdXZk1iaG5JUUhFSlBvMUdrYXc?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9wEoUekPg8zVgjVoGYYVGV5rRHvegugzBP4P4RGscjqADknAL3CS7WbzBXAsQCOV7_rMQ-o5NtIGtTtjL1NecoDPTJKQFTV",
-      "date": "2026-12-15T09:00:00Z"
+      "title": "Auckland Airport’s domestic passengers down 7% heading into summer",
+      "source": "New Zealand Herald",
+      "url": "https://www.nzherald.co.nz/business/companies/airlines/auckland-airports-domestic-passengers-down-7-heading-into-summer/premium/G7IVGUFSC5BURAFCWSUIXFPS6U/",
+      "date": "2026-12-16T02:42:22Z"
     },
     {
-      "title": "Conociendo la realidad del casino glorion desde el terreno",
-      "source": "Sinhalanet.net",
-      "url": "https://www.sinhalanet.net/conociendo-la-realidad-del-casino-glorion-desde-el-terreno-e2659dff",
-      "date": "2026-12-15T08:57:05Z"
+      "title": "Stock market today: BSE Sensex tumbles over 1%, NSE Nifty50 below 25,700",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/sensex-stock-market-today-16-decembember-2026-live-updates-nse-bse-gift-nifty-50-top-gainers-losers-mcx-stocks-in-focus-market-news/liveblog/136776109.cms",
+      "date": "2026-12-16T02:42:11Z"
     },
     {
-      "title": "Stock exchange beats stock market: How BSE's 56% rally left every Nifty heavyweight behind in 2026",
+      "title": "Stocks to watch: Maruti, Bajaj Healthcare, Juniper Hotels & Jai Balaji Inds",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/stocks-to-watch-december-16-maruti-bajaj-healthcare-juniper-hotels-jai-balaji-inds-126121600109_1.html",
+      "date": "2026-12-16T02:36:06Z"
+    },
+    {
+      "title": "Treasuries Outperforming Stocks as S&P 500 Ratio Hits Lowest Since June",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/a56ffe40e898bc14",
+      "date": "2026-12-16T02:33:59Z"
+    },
+    {
+      "title": "Bitcoin, Ethereum, XRP, Dogecoin Slip as Wholesale Inflation Runs Hot: Analyst Says BTC Correction 'Could Be…",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/40c1671ab3fcb1ef",
+      "date": "2026-12-16T02:32:25Z"
+    },
+    {
+      "title": "Ather Energy, Laurus Labs, L&T top stock ideas by Motilal Oswal; here's why",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/ather-energy-laurus-labs-l-t-top-stock-ideas-by-motilal-oswal-here-s-why-126121600104_1.html",
+      "date": "2026-12-16T02:23:35Z"
+    },
+    {
+      "title": "What does it mean when a ferret licks you?",
+      "source": "Lifesciencesworld.com",
+      "url": "https://www.lifesciencesworld.com/what-does-it-mean-when-a-ferret-licks-you/",
+      "date": "2026-12-16T02:21:09Z"
+    },
+    {
+      "title": "Nifty rangebound; HCL Tech, Coromandel among breakout stks: HDFC Securities",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/stocks-to-buy-today-nifty-rangebound-hcl-tech-coromandel-among-breakout-stocks-hdfc-securities-126121600096_1.html",
+      "date": "2026-12-16T02:18:26Z"
+    },
+    {
+      "title": "Dollar holds ground as traders brace for more rate rises",
       "source": "Economictimes.com",
-      "url": "https://m.economictimes.com/markets/stocks/news/stock-exchange-beats-stock-market-how-bses-56-rally-left-every-nifty-heavyweight-behind-in-2026/articleshow/136752234.cms",
-      "date": "2026-12-15T08:55:33Z"
+      "url": "https://m.economictimes.com/markets/forex/forex-news/dollar-holds-ground-as-traders-brace-for-more-rate-rises/articleshow/136775599.cms",
+      "date": "2026-12-16T02:18:18Z"
     },
     {
-      "title": "Our (blue) boat has it all, a little Budget sweetener, memorial services, Karamanlis’s venom, an ‘N-N government’ and market plunge",
-      "source": "Protothema.gr",
-      "url": "https://en.protothema.gr/2026/12/15/our-blue-boat-has-it-all-a-little-budget-sweetener-memorial-services-karamanliss-venom-an-n-n-government-and-market-plunge/",
-      "date": "2026-12-15T08:54:21Z"
+      "title": "Why L1 Long Short Fund is my second-biggest ASX shareholding",
+      "source": "Motley Fool Australia",
+      "url": "https://www.fool.com.au/2026/12/16/why-l1-long-short-fund-is-my-second-biggest-asx-shareholding/",
+      "date": "2026-12-16T02:14:35Z"
     },
     {
-      "title": "Shapoorji Pallonji Group unit raises $390 million via rupee bonds, bankers say",
+      "title": "Asian stocks decline on Fed, AI trade concerns: Markets wrap",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/stock-market-today-dow-s-p-live-updates",
+      "date": "2026-12-16T02:12:20Z"
+    },
+    {
+      "title": "Asian stocks fall sharply as worries over AI trade, US rate hikes swirl - Reuters",
+      "source": "Google News",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMigwFBVV95cUxPT09tQVZVeklabWNOaDlDUlYtU0plWW1CWGtYbnoxc1pGY0RvQVNKZElYbVRlVDNMN242V0czdGJ0WENvQWhQeDVDeExuSHMtZ3BKMHBhRF9QdTg4WGoyekdHTUgwM3ZDb3JCWTVOMUFoemxzdDFVMWtkS0xwM01NcFVZTQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9y5-Ut6pde8P_bzuAlcVZxUWwtfhusGzRAjfiODR3r602Yn49Sg_OXJ_OpP5KJs1VUfNmSyVapp4Q_1w8kHiXX19z2p-Mbv",
+      "date": "2026-12-16T02:07:14Z"
+    },
+    {
+      "title": "Flat opening seen for cautious Indian stocks",
       "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/money-and-banking/shapoorji-pallonji-group-unit-raises-390-million-via-rupee-bonds-bankers-say/article71817197.ece",
-      "date": "2026-12-15T08:54:00Z"
+      "url": "https://www.thehindubusinessline.com/markets/flat-opening-seen-for-cautious-indian-stocks/article71820780.ece",
+      "date": "2026-12-16T02:05:54Z"
+    },
+    {
+      "title": "Stocks to Watch: Lemon Tree, Groww, Nykaa, Select Energy, Deep Ind",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/stocks-to-watch-lemon-tree-groww-nykaa-select-energy-deep-ind/article71820758.ece",
+      "date": "2026-12-16T02:01:14Z"
+    },
+    {
+      "title": "(Philippines Only) Level Up Your Holidays! PlayStation Holiday Sale 2026 Brings Savings on PlayStation 5 Peripherals and Games",
+      "source": "Playstation.com",
+      "url": "https://blog.playstation.com/2026/12/15/20261216-sale/",
+      "date": "2026-12-16T02:00:00Z"
+    },
+    {
+      "title": "Svatantra Microfin raises Rs 631 crore from anchor investors ahead of IPO",
+      "source": "Economictimes.com",
+      "url": "https://m.economictimes.com/markets/ipos/fpos/svatantra-microfin-raises-rs-631-crore-from-anchor-investors-ahead-of-ipo/articleshow/136775219.cms",
+      "date": "2026-12-16T01:56:20Z"
+    },
+    {
+      "title": "Do birds like their beaks rubbed?",
+      "source": "Lifesciencesworld.com",
+      "url": "https://www.lifesciencesworld.com/do-birds-like-their-beaks-rubbed/",
+      "date": "2026-12-16T01:54:31Z"
+    },
+    {
+      "title": "Kraken warns liquidation alerts for its new Bitcoin loans may come too late",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/kraken-warns-liquidation-alerts-for-its-new-bitcoin-loans-may-come-too-late/",
+      "date": "2026-12-16T01:50:10Z"
+    },
+    {
+      "title": "The Federal Reserve Keeps Hiking Interest Rates: Will It Crash the Stock Market?",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/cb4eb3d13f34ef03",
+      "date": "2026-12-16T01:47:33Z"
+    },
+    {
+      "title": "A Rocket Maker, a Conglomerate, and a Snack Giant: The Best 3 Stocks to Buy for 2027 Outside of Tech",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/0d161dd9d5d1a71f",
+      "date": "2026-12-16T01:47:25Z"
+    },
+    {
+      "title": "Bursa Malaysia opens lower, defensive stocks in focus",
+      "source": "Free Malaysia Today",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/16/bursa-malaysia-opens-lower-defensive-stocks-in-focus",
+      "date": "2026-12-16T01:46:00Z"
+    },
+    {
+      "title": "NVDA, PFE, GRAL, BYND, BZAI: 5 Trending Stocks Today",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/19b879647265d9b3",
+      "date": "2026-12-16T01:45:03Z"
+    },
+    {
+      "title": "Democratic Gov JB Pritzker signs bills that could revive Bears stadium plans in Illinois",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/outkick-sports/democratic-gov-jb-pritzker-signs-bills-revive-bears-stadium-plans-illinois",
+      "date": "2026-12-16T01:40:58Z"
     }
   ]
 }

@@ -4,198 +4,198 @@
     {
       "name": "10Y Treasury",
       "yield": 4.25,
-      "date": "2026-12-21T01:46:57.769300"
+      "date": "2026-12-22T03:39:12.734619"
     },
     {
       "name": "2Y Treasury",
       "yield": 4.75,
-      "date": "2026-12-21T01:46:57.769305"
+      "date": "2026-12-22T03:39:12.734630"
     }
   ],
   "bitcoin": {
-    "price": 45953,
-    "date": "2026-12-21T01:46:57.886810"
+    "price": 45636,
+    "date": "2026-12-22T03:39:12.884566"
   },
   "news": [
     {
-      "title": "What are some interesting facts about the warty frogfish?",
+      "title": "What 7 Spikes in Wall Street's Fear Gauge Teach S&P 500 Investors in 2027 and Beyond",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/8b4e12e88c0a4856",
+      "date": "2026-12-21T03:33:53Z"
+    },
+    {
+      "title": "NVDA Teams With Sheba Medical on AI Health Research Hub",
+      "source": "GuruFocus.com",
+      "url": "https://www.gurufocus.com/news/9265374/nvda-teams-with-sheba-medical-on-ai-health-research-hub",
+      "date": "2026-12-21T03:25:50Z"
+    },
+    {
+      "title": "Positive Trend: BSE among 6 stocks that closed above VWAP",
+      "source": "Economictimes.com",
+      "url": "https://m.economictimes.com/markets/stocks/news/positive-trend-bse-among-6-stocks-that-closed-above-vwap/trend-watch/slideshow/136909608.cms",
+      "date": "2026-12-21T03:21:30Z"
+    },
+    {
+      "title": "Gilead’s $7.8B Cancer Bet, 3 FDA Deadlines And A New S&P 500 Entrant — Biotech Stocks To Watch This Week",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/ebb554a93342601b",
+      "date": "2026-12-21T03:18:49Z"
+    },
+    {
+      "title": "Asian stocks start week on front foot to extend rebound",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/1bfb5cb9b062bb21",
+      "date": "2026-12-21T03:18:36Z"
+    },
+    {
+      "title": "Indian Refining Stocks Gaining From Shifting Global Oil Trade Routes",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/3d35df7956b1301f",
+      "date": "2026-12-21T03:18:29Z"
+    },
+    {
+      "title": "marketsince 0.1.0",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/marketsince/0.1.0/",
+      "date": "2026-12-21T03:11:15Z"
+    },
+    {
+      "title": "marketsince added to PyPI",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/marketsince/",
+      "date": "2026-12-21T03:11:11Z"
+    },
+    {
+      "title": "What does it mean when you hear coyotes crying?",
       "source": "Lifesciencesworld.com",
-      "url": "https://www.lifesciencesworld.com/what-are-some-interesting-facts-about-the-warty-frogfish/",
-      "date": "2026-12-20T01:31:31Z"
+      "url": "https://www.lifesciencesworld.com/what-does-it-mean-when-you-hear-coyotes-crying/",
+      "date": "2026-12-21T03:06:24Z"
     },
     {
-      "title": "Why investors should take sector-heavy bets with caution",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/why-investors-should-take-sector-heavy-bets-with-caution-11797594928024.html",
-      "date": "2026-12-20T01:30:28Z"
-    },
-    {
-      "title": "Archer and Joby Aviation Had a Brutal 2026, and 2027 Looks Critical for Flying Car Stocks",
+      "title": "3 Dividend Stocks to Buy in December and Hold Forever",
       "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/fa0a1ce3b8e39981",
-      "date": "2026-12-20T01:06:50Z"
+      "url": "https://biztoc.com/x/fbb41ba00879093a",
+      "date": "2026-12-21T03:03:01Z"
     },
     {
-      "title": "Two Bank Stocks Oppenheimer Expects to Lead the Recovery After the Sector Drop",
+      "title": "'The Gilded Age' Season 4 Finale, Explained: Showrunners Interview",
+      "source": "Hollywood Reporter",
+      "url": "https://www.hollywoodreporter.com/tv/tv-features/the-gilded-age-season-4-finale-showrunners-interview-1236781169/",
+      "date": "2026-12-21T03:00:00Z"
+    },
+    {
+      "title": "Positive Breakout: These 4 stocks closed above their 200-DMAs",
+      "source": "Economictimes.com",
+      "url": "https://m.economictimes.com/markets/stocks/news/positive-breakout-these-4-stocks-closed-above-their-200-dmas/trend-watch/slideshow/136909241.cms",
+      "date": "2026-12-21T02:58:56Z"
+    },
+    {
+      "title": "SPCX, NVDA, TSLA, MU, ORCL: Why Retail Traders Couldn't Take Their Eyes Off These Stocks Last Week",
       "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/a9057ae61e485952",
-      "date": "2026-12-20T01:06:23Z"
+      "url": "https://biztoc.com/x/ab1c11ba09336ddf",
+      "date": "2026-12-21T02:47:48Z"
     },
     {
-      "title": "lumibot 4.6.135",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/lumibot/4.6.135/",
-      "date": "2026-12-20T00:54:27Z"
-    },
-    {
-      "title": "Explodes as Investors Eye This Multi-Billion-Dollar Opportunity",
+      "title": "5 Blue-Chip Dividend Stocks I Think Are Worth Holding for 2027 and Beyond",
       "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/6cb6714f7c66a085",
-      "date": "2026-12-20T00:51:43Z"
+      "url": "https://biztoc.com/x/f8b893e713ec7276",
+      "date": "2026-12-21T02:47:27Z"
     },
     {
-      "title": "Semiconductor Stocks Are Historically Cheap. Here Are the Top 5 to Buy for 2027, According to Select Wall Street Analysts",
+      "title": "A Green Beret Faces 20 Years Over $409,881 in Polymarket Bets. Congress Can’t Even Ban Its Own Stock Trading.",
+      "source": "Thegatewaypundit.com",
+      "url": "https://www.thegatewaypundit.com/2026/12/green-beret-faces-20-years-409881-polymarket-bets/",
+      "date": "2026-12-21T02:40:08Z"
+    },
+    {
+      "title": "Stocks to watch today: HAL, Alembic Pharma, Dr Reddy's, Lenskart, Lupin",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/stocks-to-watch-today-hal-alembic-pharma-dr-reddy-s-lenskart-lupin-126122100064_1.html",
+      "date": "2026-12-21T02:35:19Z"
+    },
+    {
+      "title": "He Moves $300,000 of His 401(k) Out of Stocks and Into Copper to Escape the AI Hype. Copper Sinks Nearly 20% Anyway, Because the Metal Was Riding the Same Bet",
       "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/bc0ca3a672d0814f",
-      "date": "2026-12-20T00:51:30Z"
+      "url": "https://biztoc.com/x/1919c924b6e9ddc4",
+      "date": "2026-12-21T02:32:03Z"
     },
     {
-      "title": "Rockets 31% Higher In Just 5 Days. Here’s What Happened",
+      "title": "Nifty trend remains indecisive; Angel One bullish on these 3 stocks",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/nifty-trend-remains-indecisive-angel-one-bullish-on-these-3-stocks-126122100059_1.html",
+      "date": "2026-12-21T02:29:52Z"
+    },
+    {
+      "title": "The $6.3 Billion Job Interview: How North Korea Built A Fake Startup To Rob Binance",
+      "source": "Zerohedge.com",
+      "url": "https://www.zerohedge.com/crypto/63-billion-job-interview-how-north-korea-built-fake-startup-rob-binance",
+      "date": "2026-12-21T02:20:00Z"
+    },
+    {
+      "title": "Do dogs think they are humans?",
+      "source": "Lifesciencesworld.com",
+      "url": "https://www.lifesciencesworld.com/do-dogs-think-they-are-humans/",
+      "date": "2026-12-21T02:19:02Z"
+    },
+    {
+      "title": "Oil prices rise as West Asia attacks stoke fears over supply disruptions",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/commodities/oil-prices-rise-as-west-asia-attacks-stoke-fears-over-supply-disruptions-126122100052_1.html",
+      "date": "2026-12-21T02:16:37Z"
+    },
+    {
+      "title": "Economic Digest: A Snapshot of Nepal’s Business News",
+      "source": "Khabarhub.com",
+      "url": "https://english.khabarhub.com/2026/21/580189/",
+      "date": "2026-12-21T02:15:20Z"
+    },
+    {
+      "title": "Chalet Hotels, Exide among Choice Broking's top 3 stock ideas this week",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/chalet-hotels-exide-among-choice-broking-s-top-3-stock-ideas-this-week-126122100054_1.html",
+      "date": "2026-12-21T02:12:14Z"
+    },
+    {
+      "title": "Positive start seen for Indian stocks",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/positive-start-seen-for-indian-stocks/article71839964.ece",
+      "date": "2026-12-21T02:10:18Z"
+    },
+    {
+      "title": "Asian markets edge higher, but inflation, Nvidia concerns remain a risk",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/asian-markets-edge-higher-but-inflation-nvidia-concerns-remain-a-risk-126122100048_1.html",
+      "date": "2026-12-21T02:09:54Z"
+    },
+    {
+      "title": "Oil prices rise on supply worries stoked by Middle East attacks",
+      "source": "Economictimes.com",
+      "url": "https://m.economictimes.com/markets/commodities/news/oil-prices-rise-on-supply-worries-stoked-by-middle-east-attacks/articleshow/136908211.cms",
+      "date": "2026-12-21T02:05:39Z"
+    },
+    {
+      "title": "Mumbai civic body BMC eyes foreign bonds to fund infrastructure push",
+      "source": "The Times of India",
+      "url": "https://economictimes.indiatimes.com/news/economy/finance/mumbai-civic-body-bmc-eyes-foreign-bonds-to-fund-infrastructure-push/articleshow/136908127.cms",
+      "date": "2026-12-21T02:03:48Z"
+    },
+    {
+      "title": "Mumbai civic body BMC eyes foreign bonds to fund infrastructure push",
+      "source": "Economictimes.com",
+      "url": "https://m.economictimes.com/news/economy/finance/mumbai-civic-body-bmc-eyes-foreign-bonds-to-fund-infrastructure-push/articleshow/136908127.cms",
+      "date": "2026-12-21T02:03:48Z"
+    },
+    {
+      "title": "Dollar off highs but supported as traders prepare to stand down for holidays",
+      "source": "Economictimes.com",
+      "url": "https://m.economictimes.com/markets/forex/forex-news/dollar-off-highs-but-supported-as-traders-prepare-to-stand-down-for-holidays/articleshow/136908187.cms",
+      "date": "2026-12-21T02:03:09Z"
+    },
+    {
+      "title": "3 AI Infrastructure Stocks to Watch After Anthropic Tightens Claude Training Rules",
       "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/9f6e8587e84527ca",
-      "date": "2026-12-20T00:51:29Z"
-    },
-    {
-      "title": "Suddenly Makes a Powerful Double-Digit Gain. Here’s What Happened",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/90a087ff218327ac",
-      "date": "2026-12-20T00:36:27Z"
-    },
-    {
-      "title": "Gets a Massive Double-Digit Gain. This Development Bolstered Sentiment",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/960aa9544252b1c2",
-      "date": "2026-12-20T00:36:26Z"
-    },
-    {
-      "title": "In Spotlight: CoreWeave (CRWV) Gets 36% Boost From This Major Development",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/b41634268c448d79",
-      "date": "2026-12-20T00:36:24Z"
-    },
-    {
-      "title": "Gets 45.6% Boost From This Multi-Billion-Dollar Move",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/cb36bcef20a287eb",
-      "date": "2026-12-20T00:36:00Z"
-    },
-    {
-      "title": "Suddenly Surged 54%. Here’s What Happened",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/7fe7f3fbf2be0450",
-      "date": "2026-12-20T00:35:55Z"
-    },
-    {
-      "title": "Just Posted a 52% Whopping Gain. Here’s What Boosted Sentiment",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/6373101286c469a8",
-      "date": "2026-12-20T00:35:55Z"
-    },
-    {
-      "title": "Blake Baker Drops Pointed LSU Farewell After Taking $9.9M Ohio State Deal",
-      "source": "Heavy.com",
-      "url": "https://heavy.com/sports/college-football/lsu-tigers/blake-baker-farewell-9-9m-ohio-state-deal/",
-      "date": "2026-12-20T00:34:25Z"
-    },
-    {
-      "title": "Just Delivered a Jaw-Dropping 70% Gain",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/2a25e1d759792b8c",
-      "date": "2026-12-20T00:05:21Z"
-    },
-    {
-      "title": "Just Soared 54%. Here’s What Happened",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/acd540a7a90fd006",
-      "date": "2026-12-20T00:05:01Z"
-    },
-    {
-      "title": "Are researchers in tax-funded study killing coyotes to study their grief?",
-      "source": "Snopes.com",
-      "url": "https://www.snopes.com/news/2026/12/20/research-coyotes-killed-grief/",
-      "date": "2026-12-20T00:00:00Z"
-    },
-    {
-      "title": "3 REIT Stocks for Higher Rental Demand as Homeownership Gets Harder",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/63daf7fee3a1f980",
-      "date": "2026-12-19T23:49:21Z"
-    },
-    {
-      "title": "Better AI Stock for 2027: Nvidia vs. Anthropic",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/8788e1111858071e",
-      "date": "2026-12-19T23:49:17Z"
-    },
-    {
-      "title": "Wells Fargo resets Nvidia stock price target",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/f1d6cb7553ec75a9",
-      "date": "2026-12-19T23:49:16Z"
-    },
-    {
-      "title": "How Long Have Bitcoin, Ethereum, XRP, and Solana Taken to Recover From Past Crashes?",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/c0f49d32fbe96e3e",
-      "date": "2026-12-19T23:49:12Z"
-    },
-    {
-      "title": "Transition to alternatives is not an oil-derisking strategy",
-      "source": "Wnd.com",
-      "url": "https://www.wnd.com/2026/12/transition-alternatives-is-not-oil-derisking-strategy/",
-      "date": "2026-12-19T23:06:24Z"
-    },
-    {
-      "title": "Bitcoin and XRP Have Fallen About 50% in a Year. How Has This Cryptocurrency Nearly Tripled?",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/6b80d6eedd3f72c1",
-      "date": "2026-12-19T23:02:52Z"
-    },
-    {
-      "title": "Bartering When the Money Dies: How to Trade for Food, Fuel and Medicine in a Post-Collapse World",
-      "source": "Activistpost.com",
-      "url": "https://activistpost.com/bartering-when-the-money-dies-how-to-trade-for-food-fuel-and-medicine-in-a-post-collapse-world/",
-      "date": "2026-12-19T22:57:00Z"
-    },
-    {
-      "title": "Should I buy Catapult, Life360, WiseTech, and Xero shares?",
-      "source": "Motley Fool Australia",
-      "url": "https://www.fool.com.au/2026/12/20/should-i-buy-catapult-life360-wisetech-and-xero-shares/",
-      "date": "2026-12-19T22:30:00Z"
-    },
-    {
-      "title": "How $6,500 in Each of 6 Dividend Stocks Turns Into More Than $2,900 a Year, With No Yield Under 5%",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/bbed012339d72f1a",
-      "date": "2026-12-19T22:16:37Z"
-    },
-    {
-      "title": "Phony millionaire bribed foreign official with lavish helicopter ride to Lakers game",
-      "source": "New York Post",
-      "url": "https://nypost.com/2026/12/19/us-news/california-businessman-pleads-guilty-to-bribing-foreign-official-with-helicopter-ride-to-lakers-game/",
-      "date": "2026-12-19T22:09:25Z"
-    },
-    {
-      "title": "WWE SmackDown Review: Damian Priest Wins the U.S. Title",
-      "source": "Bleeding Cool News",
-      "url": "https://bleedingcool.com/tv/wwe-smackdown-review-damian-priest-wins-the-u-s-title/",
-      "date": "2026-12-19T22:06:11Z"
-    },
-    {
-      "title": "quantset 0.2.0",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/quantset/0.2.0/",
-      "date": "2026-12-19T21:48:17Z"
+      "url": "https://biztoc.com/x/a324ed23ba25afcc",
+      "date": "2026-12-21T02:01:15Z"
     }
   ]
 }

@@ -4,198 +4,186 @@
     {
       "name": "10Y Treasury",
       "yield": 4.25,
-      "date": "2026-12-27T02:11:48.488010"
+      "date": "2026-12-28T02:37:22.545205"
     },
     {
       "name": "2Y Treasury",
       "yield": 4.75,
-      "date": "2026-12-27T02:11:48.488015"
+      "date": "2026-12-28T02:37:22.545213"
     }
   ],
   "bitcoin": {
-    "price": 49232,
-    "date": "2026-12-27T02:11:48.524176"
+    "price": 48649,
+    "date": "2026-12-28T02:37:22.581418"
   },
   "news": [
     {
-      "title": "allpath-trade 2.0.1",
+      "title": "finlab 2.3.32",
       "source": "Pypi.org",
-      "url": "https://pypi.org/project/allpath-trade/2.0.1/",
-      "date": "2026-12-26T02:04:24Z"
+      "url": "https://pypi.org/project/finlab/2.3.32/",
+      "date": "2026-12-27T02:12:59Z"
     },
     {
-      "title": "allpath-trade added to PyPI",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/allpath-trade/",
-      "date": "2026-12-26T02:04:19Z"
+      "title": "Japan's SMBC eyes driver's seat at Yes Bank with 51% holding",
+      "source": "Economictimes.com",
+      "url": "https://m.economictimes.com/industry/banking/finance/banking/japans-smbc-eyes-drivers-seat-at-yes-bank-with-51-holding/articleshow/137026481.cms",
+      "date": "2026-12-27T02:12:09Z"
     },
     {
-      "title": "Why Hong Kong-based expats are looking to build up overseas property portfolios",
+      "title": "CATL Stock And 2 Battery And Grid Equipment Picks For Electrification Growth",
       "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/4d1da9f2ad793153",
-      "date": "2026-12-26T02:02:53Z"
+      "url": "https://biztoc.com/x/546deb93833d5159",
+      "date": "2026-12-27T02:06:57Z"
     },
     {
-      "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life",
+      "title": "Australia Sends A Warning On The Economy",
+      "source": "Zerohedge.com",
+      "url": "https://www.zerohedge.com/markets/australia-sends-warning-economy",
+      "date": "2026-12-27T02:05:00Z"
+    },
+    {
+      "title": "Banks face margin squeeze as cheap deposit era ends",
+      "source": "Economictimes.com",
+      "url": "https://m.economictimes.com/industry/banking/finance/banking/banks-face-margin-squeeze-as-cheap-deposit-era-ends/articleshow/137025506.cms",
+      "date": "2026-12-27T02:04:23Z"
+    },
+    {
+      "title": "Stocks Have Plunged in December. Here's What Long-Term Investors Should Do Next",
       "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/4bc5e2e97edcb87d",
-      "date": "2026-12-26T02:02:45Z"
+      "url": "https://biztoc.com/x/c9f5a15a41c58625",
+      "date": "2026-12-27T01:51:23Z"
     },
     {
-      "title": "3 European Offshore Wind Stocks Worth Watching After Ørsted Hornsea 3 First Power",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/6bf1e4a7bba4c830",
-      "date": "2026-12-26T01:01:20Z"
-    },
-    {
-      "title": "Bitcoin Monthly Returns End 2026 Down 43%, Yet BTC Reclaims $1 Trillion",
-      "source": "Dcforecasts.com",
-      "url": "https://www.dcforecasts.com/analysis/bitcoin-monthly-returns-2026-reclaims-1-trillion-cap/",
-      "date": "2026-12-26T00:41:05Z"
-    },
-    {
-      "title": "What is the most interesting fact about eagles?",
+      "title": "Which is a better pet chinchilla or guinea pig?",
       "source": "Lifesciencesworld.com",
-      "url": "https://www.lifesciencesworld.com/what-is-the-most-interesting-fact-about-eagles/",
-      "date": "2026-12-26T00:34:59Z"
+      "url": "https://www.lifesciencesworld.com/which-is-a-better-pet-chinchilla-or-guinea-pig/",
+      "date": "2026-12-27T01:50:50Z"
     },
     {
-      "title": "Boxing Day sales rush despite tightened purse strings",
-      "source": "PerthNow",
-      "url": "https://www.perthnow.com.au/news/business/boxing-day-sales-rush-despite-tightened-purse-strings-c-23341276",
-      "date": "2026-12-26T00:18:56Z"
+      "title": "RFC 2324 Turned HTTP Into a Coffee-Pot Protocol and Gave the Web Error 418: I'm a Teapot",
+      "source": "Lockergnome.com",
+      "url": "https://lockergnome.com/rfc-turned-http-into-a-coffee-pot-protocol-and-gave-the-web/",
+      "date": "2026-12-27T01:46:38Z"
     },
     {
-      "title": "How pocket money grows when children do chores in the garden",
-      "source": "Dailymail.com",
-      "url": "https://www.dailymail.com/news/article-16394305/How-pocket-money-grows-children-chores-garden.html",
-      "date": "2026-12-26T00:05:46Z"
+      "title": "2027 Economic and Stock Market Predictions",
+      "source": "Milliondollarjourney.com",
+      "url": "https://milliondollarjourney.com/market-predictions-2027.htm",
+      "date": "2026-12-27T01:33:20Z"
     },
     {
-      "title": "Christmas: Shun violence, divisive rhetoric, Kukah, NSCIA warn politicians",
-      "source": "The Punch",
-      "url": "https://punchng.com/christmas-shun-violence-divisive-rhetoric-kukah-nscia-warn-politicians/",
-      "date": "2026-12-26T00:05:08Z"
+      "title": "‘I Told My Team I Needed to Sell My Equity,’ LeBron James Says After Nike Raised Concerns About a League He Backed. He Reportedly Borrowed Almost $300 Million Against Income Like the Nike Deal",
+      "source": "24/7 Wall St.",
+      "url": "https://247wallst.com/investing/2026/12/26/i-told-my-team-i-needed-to-sell-my-equity-lebron-james-says-after-nike-raised-concerns-about-a-league-he-backed-he-reportedly-borrowed-almost-300-million-against-income-like-the-nike-deal/",
+      "date": "2026-12-27T01:17:00Z"
     },
     {
-      "title": "Create shared experiences that strengthen family bonds",
-      "source": "The Punch",
-      "url": "https://punchng.com/create-shared-experiences-that-strengthen-family-bonds/",
-      "date": "2026-12-25T23:51:42Z"
-    },
-    {
-      "title": "Up to 50% off Selected LEGO Sets: Holiday Express Train (10361) $99.99, Pokémon Red (40868) $64.99 + More @ LEGO Certified Store",
-      "source": "Ozbargain.com.au",
-      "url": "https://www.ozbargain.com.au/node/990511",
-      "date": "2026-12-25T23:47:33Z"
-    },
-    {
-      "title": "3 Stocks Benefiting From Higher Treasury Yields Through Market Infrastructure",
+      "title": "The 4 Best Stocks to Buy for 2027 With $200 in Holiday Cash",
       "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/d1157c9977cd6a4d",
-      "date": "2026-12-25T23:44:26Z"
+      "url": "https://biztoc.com/x/7159a5c2ba8c23e6",
+      "date": "2026-12-27T01:05:02Z"
     },
     {
-      "title": "Here's What $10,000 in NextEra Energy Would Pay You in Dividends in 2027",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/30bcf3f697b386ab",
-      "date": "2026-12-25T23:28:54Z"
-    },
-    {
-      "title": "1 \"Magnificent Seven\" Stock to Buy Ahead of 2027, and 1 to Sell",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/1231ae09daddf4ea",
-      "date": "2026-12-25T23:13:26Z"
-    },
-    {
-      "title": "Live: Australia looks to respond against New Zealand as Boxing Day Test begins",
-      "source": "ABC News (AU)",
-      "url": "https://www.abc.net.au/news/2026-12-26/australia-vs-new-zealand-boxing-day-test-live-updates-day-one/107534586",
-      "date": "2026-12-25T22:51:52Z"
-    },
-    {
-      "title": "Stanley Druckenmiller Bought $6 Billion of Tech Stocks in March 2000 and Lost $3 Billion in 6 Weeks. In 2026, He Sold Out of AMD and Alphabet Before AI Stocks Fell and Says ‘I’m Not Playing’",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/c3b0966ca0b42206",
-      "date": "2026-12-25T22:42:37Z"
-    },
-    {
-      "title": "UAE Investors Exit 49% Stake in USD1 Stablecoin Bank Before Senate Deadline",
+      "title": "SEC Rule 611 Ends June 21, 2027, Lifting a Constraint on Tokenized Securities",
       "source": "Dcforecasts.com",
-      "url": "https://www.dcforecasts.com/regulation/uae-investors-exit-usd1-stablecoin-bank-senate-deadline/",
-      "date": "2026-12-25T22:41:14Z"
+      "url": "https://www.dcforecasts.com/regulation/tokenized-securities-sec-rule-611-ends-june-21-2027/",
+      "date": "2026-12-27T00:48:04Z"
     },
     {
-      "title": "Outgoing lefty Rep. Jasmine Crockett had a wildly successful year in the stock market",
-      "source": "New York Post",
-      "url": "https://nypost.com/2026/12/25/us-news/outgoing-lefty-rep-jasmine-crockett-had-a-wildly-successful-year-in-the-stock-market/",
-      "date": "2026-12-25T22:36:55Z"
+      "title": "Earn 20x Flybuys Points on Apple Gift Cards (In-Store Only) @ Coles",
+      "source": "Ozbargain.com.au",
+      "url": "https://www.ozbargain.com.au/node/990727",
+      "date": "2026-12-27T00:45:10Z"
     },
     {
-      "title": "If a Stock Market Crash Is Coming, These 3 Healthcare Stocks Are the Smartest Places to Hide",
+      "title": "Could Britain run out of water? Taps could run dry if NINE reservoirs aren't built to deal with our growing population - as it's revealed England's pipes are so leaky hosepipe bans can't make up the d",
+      "source": "Dailymail.com",
+      "url": "https://www.dailymail.com/news/article-16060471/Britain-water-scientists-urgent-concern-heatwave-drought.html",
+      "date": "2026-12-27T00:38:18Z"
+    },
+    {
+      "title": "How intelligent is a capybara?",
+      "source": "Lifesciencesworld.com",
+      "url": "https://www.lifesciencesworld.com/how-intelligent-is-a-capybara/",
+      "date": "2026-12-27T00:37:36Z"
+    },
+    {
+      "title": "Prediction: Nvidia Could Be the Safest Semiconductor Investment for 2027 Despite Export Restrictions",
       "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/d539958c0d63e5bc",
-      "date": "2026-12-25T22:27:14Z"
+      "url": "https://biztoc.com/x/23d4250173bbbd60",
+      "date": "2026-12-27T00:34:17Z"
     },
     {
-      "title": "AI Advances Push Toward Bitcoin Battle",
-      "source": "Newser",
-      "url": "https://www.newser.com/story/402298/ai-advances-push-toward-bitcoin-battle.html",
-      "date": "2026-12-25T22:17:00Z"
+      "title": "Could Britain run out of water? Taps could run dry if NINE reservoirs aren't built to deal with our growing population - as it's revealed England's pipes are so leaky hosepipe bans can't make up the d",
+      "source": "Dailymail.com",
+      "url": "https://www.dailymail.com/news/article-16060471/Britain-water-scientists-urgent-concern-heatwave-drought.html",
+      "date": "2026-12-27T00:33:27Z"
     },
     {
-      "title": "Buying Deckers Near the Height of the Hoka Craze Turned $1,000 Into Less Than $400 in Two Years",
+      "title": "Is it hard to have a chinchilla as a pet?",
+      "source": "Lifesciencesworld.com",
+      "url": "https://www.lifesciencesworld.com/is-it-hard-to-have-a-chinchilla-as-a-pet/",
+      "date": "2026-12-27T00:31:43Z"
+    },
+    {
+      "title": "Why JP Morgan and Oppenheimer Upgraded Wells Fargo (WFC) Within Two Days",
       "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/397b855ad003f29d",
-      "date": "2026-12-25T21:56:14Z"
+      "url": "https://biztoc.com/x/112c31b69d0705cb",
+      "date": "2026-12-27T00:03:26Z"
     },
     {
-      "title": "Crypto Santa rally more myth than trend, analyst says as BTC hits $50K",
-      "source": "ZyCrypto",
-      "url": "https://zycrypto.com/bitcoin-santa-rally-myth-analyst-btc-50k/",
-      "date": "2026-12-25T21:38:55Z"
+      "title": "openreceive 0.6.15",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/openreceive/0.6.15/",
+      "date": "2026-12-26T23:58:14Z"
     },
     {
-      "title": "3 AI Chip Stocks to Watch After the $250 Billion Nvidia Demand Report",
+      "title": "‘AIDHD’? Debt, pollution, cost overruns, etc: How to devalue a whole technology and go broke while you’re at it",
+      "source": "Digital Journal",
+      "url": "https://www.digitaljournal.com/article/aidhd-debt-pollution-cost-overruns-etc-how-to-devalue-a-whole-technology-and-go-broke-while-youre-at-it/",
+      "date": "2026-12-26T23:38:58Z"
+    },
+    {
+      "title": "3 Large Cap Dividend Stocks For Higher For Longer Rates",
       "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/c1caceb8aa362bb1",
-      "date": "2026-12-25T20:39:46Z"
+      "url": "https://biztoc.com/x/b0103717ffedd183",
+      "date": "2026-12-26T23:32:50Z"
     },
     {
-      "title": "This Oil ETF Crushed Nvidia and Bitcoin in 2026. What Could Go Wrong in 2027?",
+      "title": "5 Birth Months Who Carry The World’s Burdens On Their Shoulders",
+      "source": "Thoughtcatalog.com",
+      "url": "https://thoughtcatalog.com/grace-turney/2026/12/5-birth-months-who-carry-the-worlds-burdens-on-their-shoulders/",
+      "date": "2026-12-26T23:30:00Z"
+    },
+    {
+      "title": "Meet the Unstoppable Vanguard ETF With 56.9% of Its Portfolio Parked in the \"Magnificent Seven\" Stocks",
       "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/5839fd90a2a8fba7",
-      "date": "2026-12-25T20:39:37Z"
+      "url": "https://biztoc.com/x/f1ff190ebc0103d2",
+      "date": "2026-12-26T23:02:01Z"
     },
     {
-      "title": "From Cat-Prince to Werewolf Lord: Sauron's Secret First Age",
-      "source": "Omgfacts.com",
-      "url": "https://omgfacts.com/fact/from-cat-prince-to-werewolf-lord-saurons-secret-first-age-byxpr",
-      "date": "2026-12-25T20:37:52Z"
+      "title": "EP004: The Unlimited Hangout Podcast – Creative Destruction",
+      "source": "Activistpost.com",
+      "url": "https://activistpost.com/ep004-the-unlimited-hangout-podcast-creative-destruction/",
+      "date": "2026-12-26T23:00:00Z"
     },
     {
-      "title": "Юлия Латынина: Бабломой. Украинские мосты. Зеленскому опять мало. Интервью Александру Шелесту (2026-25-12)",
-      "source": "YouTube",
-      "url": "https://www.youtube.com/supported_browsers?next_url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DBEDBdUzyyBI",
-      "date": "2026-12-25T20:34:43Z"
+      "title": "A Crucial Building Block for Life Just Turned Up in Titan’s Clouds",
+      "source": "Universe Today",
+      "url": "https://www.universetoday.com/articles/a-crucial-building-block-for-life-just-turned-up-in-titans-clouds",
+      "date": "2026-12-26T22:58:36Z"
     },
     {
-      "title": "Three of 2025’s Best S&P 500 Stocks Doubled Again in 2026",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/64a993dfef186d0d",
-      "date": "2026-12-25T20:24:23Z"
+      "title": "Physical Bitcoin Redemptions Reach 2,217 BTC in 2026, Half of It in December",
+      "source": "Dcforecasts.com",
+      "url": "https://www.dcforecasts.com/bitcoin-news/physical-bitcoin-casascius-redemptions-2217-btc-2026/",
+      "date": "2026-12-26T22:47:19Z"
     },
     {
-      "title": "3 Semiconductor Stocks to Watch as US China Chip Export Rules Tighten",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/c40cc7595041644f",
-      "date": "2026-12-25T20:24:19Z"
-    },
-    {
-      "title": "Open-source AI backers plan Washington push against ID checks for models",
-      "source": "The Next Web",
-      "url": "https://thenextweb.com/news/open-source-ai-coalition-congress-trace-act-hugging-face",
-      "date": "2026-12-25T20:23:05Z"
+      "title": "Ask HN: What skills do you want to develop or improve in 2027?",
+      "source": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=51067587",
+      "date": "2026-12-26T22:31:58Z"
     }
   ]
 }
